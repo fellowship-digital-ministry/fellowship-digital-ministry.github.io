@@ -249,15 +249,15 @@
       "count": 13
     },
     {
-      "book": "Obadiah",
-      "count": 9
-    },
-    {
       "book": "Haggai",
       "count": 9
     },
     {
-      "book": "Nahum",
+      "book": "Obadiah",
+      "count": 9
+    },
+    {
+      "book": "Zephaniah",
       "count": 1
     },
     {
@@ -265,7 +265,7 @@
       "count": 1
     },
     {
-      "book": "Zephaniah",
+      "book": "Nahum",
       "count": 1
     }
   ],
