@@ -1,6 +1,6 @@
 {
   "book": "Genesis",
-  "total_references": 4541,
+  "total_references": 4542,
   "chapters": {
     "37": [
       {
@@ -31664,6 +31664,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"He Saw Them\"  Mark 6:45-52",
         "url": "https://www.youtube.com/watch?v=xTkB01-htp0&t=2636"
+      },
+      {
+        "book": "Genesis",
+        "chapter": 1,
+        "verse": 3,
+        "reference_text": "Genesis 1:3",
+        "context": "let there be light. And there was light",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 836.9199981689453,
+        "end_time": 897.7200012207031,
+        "point_summary": "God's creative word in Genesis 1:3 — \"Let there be light, and there was light\" — is invoked as evidence that the God who commands prayer is omnipotent, capable of doing the impossible for those who call on Him.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
       },
       {
         "book": "Genesis",
@@ -136337,6 +136352,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Words of Knowledge\"  Proverbs 19:27",
       "url": "https://www.youtube.com/watch?v=pj3f7Vssgas&t=1476"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 1,
+      "verse": 3,
+      "reference_text": "Genesis 1:3",
+      "context": "let there be light. And there was light",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 836.9199981689453,
+      "end_time": 897.7200012207031,
+      "point_summary": "God's creative word in Genesis 1:3 — \"Let there be light, and there was light\" — is invoked as evidence that the God who commands prayer is omnipotent, capable of doing the impossible for those who call on Him.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "book": "Jeremiah",
-  "total_references": 368,
+  "total_references": 371,
   "chapters": {
     "31": [
       {
@@ -964,6 +964,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Marvel At Jesus\" Matthew 8:23-27",
         "url": "https://www.youtube.com/watch?v=BGQCm4jm-rE&t=1728"
+      },
+      {
+        "book": "Jeremiah",
+        "chapter": 33,
+        "verse": 3,
+        "reference_text": "Jeremiah 33:3",
+        "context": "call unto me and I will answer thee and show thee great and mighty things which thou knowest not",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 726.9599761962891,
+        "end_time": 793.8799743652344,
+        "point_summary": "Jeremiah 33:3 is cited as scriptural warrant for the assurance that God hears and answers prayer, inviting believers to call on Him with confidence.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=726"
+      },
+      {
+        "book": "Jeremiah",
+        "chapter": 33,
+        "verse": 3,
+        "reference_text": "Jeremiah 33:3",
+        "context": "call unto me and I will answer thee and show thee great and mighty things which thou knowest not",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 836.9199981689453,
+        "end_time": 897.7200012207031,
+        "point_summary": "Prayer as the first response to affliction is grounded in God's own invitation—cited here as Jeremiah 33:3—that he hears, answers, and reveals great and mighty things to those who call on him.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
       }
     ],
     "1": [
@@ -4838,6 +4868,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"I Have Chosen The Way Of Truth\"  II John 1:1-13",
         "url": "https://www.youtube.com/watch?v=o1Jy7FCh5qo&t=1973"
+      },
+      {
+        "book": "Jeremiah",
+        "chapter": null,
+        "verse": null,
+        "reference_text": "Jeremiah",
+        "context": "As you study through the book of Jeremiah in particular, you'll find that on a number of occasions, the Bible will mention in that particular book how the people hearkened not.",
+        "is_implicit": false,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 940.6200256347656,
+        "end_time": 1001.9400329589844,
+        "point_summary": "Jeremiah's repeated refrain that the people \"hearkened not\" illustrates the contrast between willful disobedience and Moses' pattern of doing exactly as the Lord commanded.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=940"
       }
     ],
     "44": [
@@ -11105,6 +11150,51 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"I Have Chosen The Way Of Truth\"  II John 1:1-13",
       "url": "https://www.youtube.com/watch?v=o1Jy7FCh5qo&t=1973"
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 3,
+      "reference_text": "Jeremiah 33:3",
+      "context": "call unto me and I will answer thee and show thee great and mighty things which thou knowest not",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 726.9599761962891,
+      "end_time": 793.8799743652344,
+      "point_summary": "Jeremiah 33:3 is cited as scriptural warrant for the assurance that God hears and answers prayer, inviting believers to call on Him with confidence.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=726"
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": null,
+      "verse": null,
+      "reference_text": "Jeremiah",
+      "context": "As you study through the book of Jeremiah in particular, you'll find that on a number of occasions, the Bible will mention in that particular book how the people hearkened not.",
+      "is_implicit": false,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 940.6200256347656,
+      "end_time": 1001.9400329589844,
+      "point_summary": "Jeremiah's repeated refrain that the people \"hearkened not\" illustrates the contrast between willful disobedience and Moses' pattern of doing exactly as the Lord commanded.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=940"
+    },
+    {
+      "book": "Jeremiah",
+      "chapter": 33,
+      "verse": 3,
+      "reference_text": "Jeremiah 33:3",
+      "context": "call unto me and I will answer thee and show thee great and mighty things which thou knowest not",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 836.9199981689453,
+      "end_time": 897.7200012207031,
+      "point_summary": "Prayer as the first response to affliction is grounded in God's own invitation—cited here as Jeremiah 33:3—that he hears, answers, and reveals great and mighty things to those who call on him.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "book": "Luke",
-  "total_references": 905,
+  "total_references": 909,
   "chapters": {
     "10": [
       {
@@ -1928,6 +1928,21 @@
       {
         "book": "Luke",
         "chapter": 1,
+        "verse": 37,
+        "reference_text": "Luke 1:37",
+        "context": "nothing is impossible with me",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 836.9199981689453,
+        "end_time": 897.7200012207031,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
+      },
+      {
+        "book": "Luke",
+        "chapter": 1,
         "verse": 41,
         "reference_text": "Luke 1:41",
         "context": "It came to pass that when Elizabeth heard the salutation of Mary, the babe leaped in her womb, and Elizabeth was filled with the Holy Ghost.",
@@ -2314,6 +2329,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"My Soul Doth Magnify The Lord\"  Luke 1:46-55",
         "url": "https://www.youtube.com/watch?v=0ddFDZGUSg8&t=2086"
+      },
+      {
+        "book": "Luke",
+        "chapter": 1,
+        "verse": 48,
+        "reference_text": "Luke 1:48",
+        "context": "Mary in Luke 1 in verse number 48 when she says, For he hath regarded the lowest state of his handmaiden, for behold, from henceforth all generations shall call me blessed",
+        "is_implicit": false,
+        "video_id": "7uR61YjDma4",
+        "start_time": 132.1199951171875,
+        "end_time": 196.44000244140625,
+        "point_summary": "The Greek word translated \"count them happy\" in James 5:11 is the same word Mary uses in Luke 1:48 when she declares all generations shall call her blessed, establishing a shared vocabulary of divine pronouncement across both texts.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=132"
       },
       {
         "book": "Luke",
@@ -9461,6 +9491,21 @@
       {
         "book": "Luke",
         "chapter": 22,
+        "verse": 32,
+        "reference_text": "Luke 22:32",
+        "context": "I've prayed for thee. He says that thy faith fail not, and when thou art converted, strengthen thy brethren",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 1718.02001953125,
+        "end_time": 1782.02001953125,
+        "point_summary": "Christ's prayer for Peter in Luke 22:32 illustrates that \"converted\" can mean restored to truth rather than initially saved, supporting the sermon's reading of James 5:19–20 as addressing straying believers.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1718"
+      },
+      {
+        "book": "Luke",
+        "chapter": 22,
         "verse": 33,
         "reference_text": "Luke 22:33",
         "context": "Peter's response in verse number 33, he says unto him, Lord, I am ready to go with thee both into prison and to death.",
@@ -12690,6 +12735,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Do Good\"  James 4:17",
         "url": "https://www.youtube.com/watch?v=381OiXEwp68&t=583"
+      },
+      {
+        "book": "Luke",
+        "chapter": 12,
+        "verse": 48,
+        "reference_text": "Luke 12:48",
+        "context": "To whom much is given, much is required",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 1423.7200317382812,
+        "end_time": 1487.2400512695312,
+        "point_summary": "Possession of Scripture creates accountability, so that ignorance of God's commands is no excuse—to whom much is given, much is required.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1423"
       }
     ],
     "9": [
@@ -27197,6 +27257,66 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2047"
+    },
+    {
+      "book": "Luke",
+      "chapter": 1,
+      "verse": 48,
+      "reference_text": "Luke 1:48",
+      "context": "Mary in Luke 1 in verse number 48 when she says, For he hath regarded the lowest state of his handmaiden, for behold, from henceforth all generations shall call me blessed",
+      "is_implicit": false,
+      "video_id": "7uR61YjDma4",
+      "start_time": 132.1199951171875,
+      "end_time": 196.44000244140625,
+      "point_summary": "The Greek word translated \"count them happy\" in James 5:11 is the same word Mary uses in Luke 1:48 when she declares all generations shall call her blessed, establishing a shared vocabulary of divine pronouncement across both texts.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=132"
+    },
+    {
+      "book": "Luke",
+      "chapter": 12,
+      "verse": 48,
+      "reference_text": "Luke 12:48",
+      "context": "To whom much is given, much is required",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 1423.7200317382812,
+      "end_time": 1487.2400512695312,
+      "point_summary": "Possession of Scripture creates accountability, so that ignorance of God's commands is no excuse—to whom much is given, much is required.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1423"
+    },
+    {
+      "book": "Luke",
+      "chapter": 1,
+      "verse": 37,
+      "reference_text": "Luke 1:37",
+      "context": "nothing is impossible with me",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 836.9199981689453,
+      "end_time": 897.7200012207031,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
+    },
+    {
+      "book": "Luke",
+      "chapter": 22,
+      "verse": 32,
+      "reference_text": "Luke 22:32",
+      "context": "I've prayed for thee. He says that thy faith fail not, and when thou art converted, strengthen thy brethren",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 1718.02001953125,
+      "end_time": 1782.02001953125,
+      "point_summary": "Christ's prayer for Peter in Luke 22:32 illustrates that \"converted\" can mean restored to truth rather than initially saved, supporting the sermon's reading of James 5:19–20 as addressing straying believers.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1718"
     }
   ]
 }

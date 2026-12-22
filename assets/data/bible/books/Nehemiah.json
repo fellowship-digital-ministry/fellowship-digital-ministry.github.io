@@ -1,6 +1,6 @@
 {
   "book": "Nehemiah",
-  "total_references": 281,
+  "total_references": 282,
   "chapters": {
     "6": [
       {
@@ -1958,6 +1958,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Biblical Response To Worldliness - Part 2\"  James 4:6-10",
         "url": "https://www.youtube.com/watch?v=Z1UCPWdB4J4&t=1209"
+      },
+      {
+        "book": "Nehemiah",
+        "chapter": 8,
+        "verse": 10,
+        "reference_text": "Nehemiah 8:10",
+        "context": "The joy of the Lord is your strength",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 578.0,
+        "end_time": 644.5999984741211,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=578"
       }
     ],
     "1": [
@@ -8455,6 +8470,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2596"
+    },
+    {
+      "book": "Nehemiah",
+      "chapter": 8,
+      "verse": 10,
+      "reference_text": "Nehemiah 8:10",
+      "context": "The joy of the Lord is your strength",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 578.0,
+      "end_time": 644.5999984741211,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=578"
     }
   ]
 }

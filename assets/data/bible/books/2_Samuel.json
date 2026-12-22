@@ -1,6 +1,6 @@
 {
   "book": "2_Samuel",
-  "total_references": 70,
+  "total_references": 74,
   "chapters": {
     "12": [
       {
@@ -813,6 +813,36 @@
       {
         "book": "2 Samuel",
         "chapter": 22,
+        "verse": 7,
+        "reference_text": "2 Samuel 22:7",
+        "context": "In 2 Samuel chapter 22, in verse number 7",
+        "is_implicit": false,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 977.2000122070312,
+        "end_time": 1047.760009765625,
+        "point_summary": "David's testimony in 2 Samuel 22:7 is cited as a biblical example that God hears the cries of the afflicted, directly illustrating James 5:13's command to pray in distress.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=977"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 22,
+        "verse": 7,
+        "reference_text": "In my distress, I called upon the Lord",
+        "context": "In my distress, I called upon the Lord and cried to my God, and he did hear my voice out of his temple, and my cry did enter into his ears.",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 977.2000122070312,
+        "end_time": 1047.760009765625,
+        "point_summary": "David's testimony in 2 Samuel 22:7 is cited as a biblical example that God hears the cry of the afflicted, directly illustrating James 5:13's command to pray in distress.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=977"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 22,
         "verse": 31,
         "reference_text": "2 Samuel 22:31",
         "context": "The Bible says this in verse number 31,",
@@ -1070,6 +1100,38 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "El Olam",
         "url": "https://www.youtube.com/watch?v=fbc-2025-09-03mw-el-olam&t=841"
+      }
+    ],
+    "6": [
+      {
+        "book": "2 Samuel",
+        "chapter": 6,
+        "verse": 3,
+        "reference_text": "2 Samuel 6:3",
+        "context": "They brought it on a cart",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 1615.5800476074219,
+        "end_time": 1676.0400390625,
+        "point_summary": "When Uzzah was struck dead for touching the ark being transported on a cart, it illustrates that God had already prescribed exactly how the ark was to be moved, and using the world's method instead of God's commanded method brought deadly consequences.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1615"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 6,
+        "verse": 6,
+        "reference_text": "2 Samuel 6:6-7",
+        "context": "as it was going over that threshing floor, Uzzah tried to hold it because it was gonna shake and he tries to hold it and God kills him",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 1615.5800476074219,
+        "end_time": 1676.0400390625,
+        "point_summary": "When Uzzah touched the ark and was struck dead, it illustrated that God's commands about how to handle holy things are not negotiable, and doing sacred work the world's way rather than God's prescribed way brings judgment rather than blessing.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1615"
       }
     ]
   },
@@ -2123,6 +2185,66 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "Cain Slew Abel",
       "url": "https://www.youtube.com/watch?v=fbc-091519pm-cain-slew-abel&t=2265"
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 3,
+      "reference_text": "2 Samuel 6:3",
+      "context": "They brought it on a cart",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 1615.5800476074219,
+      "end_time": 1676.0400390625,
+      "point_summary": "When Uzzah was struck dead for touching the ark being transported on a cart, it illustrates that God had already prescribed exactly how the ark was to be moved, and using the world's method instead of God's commanded method brought deadly consequences.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1615"
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 6,
+      "verse": 6,
+      "reference_text": "2 Samuel 6:6-7",
+      "context": "as it was going over that threshing floor, Uzzah tried to hold it because it was gonna shake and he tries to hold it and God kills him",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 1615.5800476074219,
+      "end_time": 1676.0400390625,
+      "point_summary": "When Uzzah touched the ark and was struck dead, it illustrated that God's commands about how to handle holy things are not negotiable, and doing sacred work the world's way rather than God's prescribed way brings judgment rather than blessing.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=1615"
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 7,
+      "reference_text": "2 Samuel 22:7",
+      "context": "In 2 Samuel chapter 22, in verse number 7",
+      "is_implicit": false,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 977.2000122070312,
+      "end_time": 1047.760009765625,
+      "point_summary": "David's testimony in 2 Samuel 22:7 is cited as a biblical example that God hears the cries of the afflicted, directly illustrating James 5:13's command to pray in distress.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=977"
+    },
+    {
+      "book": "2 Samuel",
+      "chapter": 22,
+      "verse": 7,
+      "reference_text": "In my distress, I called upon the Lord",
+      "context": "In my distress, I called upon the Lord and cried to my God, and he did hear my voice out of his temple, and my cry did enter into his ears.",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 977.2000122070312,
+      "end_time": 1047.760009765625,
+      "point_summary": "David's testimony in 2 Samuel 22:7 is cited as a biblical example that God hears the cry of the afflicted, directly illustrating James 5:13's command to pray in distress.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=977"
     }
   ]
 }

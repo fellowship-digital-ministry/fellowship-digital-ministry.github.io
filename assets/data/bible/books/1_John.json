@@ -1,6 +1,6 @@
 {
   "book": "1_John",
-  "total_references": 1144,
+  "total_references": 1152,
   "chapters": {
     "2": [
       {
@@ -1097,6 +1097,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Do Good\"  James 4:17",
         "url": "https://www.youtube.com/watch?v=381OiXEwp68&t=2951"
+      },
+      {
+        "book": "1 John",
+        "chapter": 2,
+        "verse": 1,
+        "reference_text": "1 John 2:1",
+        "context": "we have an advocate with the Father, Jesus Christ the righteous",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 739.5200042724609,
+        "end_time": 804.1199951171875,
+        "point_summary": "Christ alone serves as our advocate with the Father when we sin, grounding the rejection of human confessional mediation in 1 John 2:1.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=739"
       },
       {
         "book": "1 John",
@@ -7553,6 +7568,21 @@
       {
         "book": "1 John",
         "chapter": 4,
+        "verse": 20,
+        "reference_text": "1 John 4:20",
+        "context": "if you don't love your brother, but you say you love God, what does John say? You lie",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 2933.4200439453125,
+        "end_time": 3009.6600484848022,
+        "point_summary": "Claiming to love God while refusing to reconcile with a brother is self-deception — John's word for it, the sermon notes, is simply \"lie.\"",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2933"
+      },
+      {
+        "book": "1 John",
+        "chapter": 4,
         "verse": 21,
         "reference_text": "1 John 4:21",
         "context": "In this commandment have we from him that he who loveth God love his brother also.",
@@ -8500,6 +8530,36 @@
       {
         "book": "1 John",
         "chapter": 3,
+        "verse": 1,
+        "reference_text": "1 John 3:1",
+        "context": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God",
+        "is_implicit": false,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1443.5,
+        "end_time": 1506.2799987792969,
+        "point_summary": "God's lavish love in adopting believers as His children grounds the confident hope that when Christ appears, they will be made like Him—a certainty meant to sustain endurance under present hardship.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1443"
+      },
+      {
+        "book": "1 John",
+        "chapter": 3,
+        "verse": 1,
+        "reference_text": "1 John 3:1",
+        "context": "Therefore, the world knoweth us not, because it knew Him not. Beloved, now are we the sons of God.",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1506.2799987792969,
+        "end_time": 1581.97998046875,
+        "point_summary": "The Father's love in adopting believers as sons of God grounds the confident expectation that when Christ appears, they will see Him as He is — a hope that sustains endurance through present hardship.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+      },
+      {
+        "book": "1 John",
+        "chapter": 3,
         "verse": 2,
         "reference_text": "1 John 3:2",
         "context": "Beloved, now are we the sons of God, and it doth not yet appear what we shall be, but we know that when he shall appear, we shall be like him, for we shall, notice, see him as he is.",
@@ -8901,6 +8961,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "God Hath Seen",
         "url": "https://www.youtube.com/watch?v=fbc-2022-05-15pm-god-hath-seen&t=2377"
+      },
+      {
+        "book": "1 John",
+        "chapter": 3,
+        "verse": 2,
+        "reference_text": "1 John 3:2",
+        "context": "And it doth not yet appear what we shall be, but we know that when He shall appear, we shall be like Him, for we shall see Him as He is.",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1506.2799987792969,
+        "end_time": 1581.97998046875,
+        "point_summary": "The certain return of Christ — when believers will see Him face to face and be made like Him — is presented as the confident, Word-grounded hope that sustains endurance through present hardship.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
       },
       {
         "book": "1 John",
@@ -9310,6 +9385,21 @@
       {
         "book": "1 John",
         "chapter": 3,
+        "verse": 3,
+        "reference_text": "1 John 3:3",
+        "context": "And every man that hath this hope in him purifieth himself, even as he is pure.",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1506.2799987792969,
+        "end_time": 1581.97998046875,
+        "point_summary": "The hope of Christ's appearing—that believers will see Him as He is and be made like Him—is presented as a purifying, confidence-building truth that enables endurance through present hardship.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+      },
+      {
+        "book": "1 John",
+        "chapter": 3,
         "verse": 4,
         "reference_text": "1 John 3:4",
         "context": "whosoever committeth sin transgresseth also the law",
@@ -9381,6 +9471,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"He That Doeth Righteousness Is Righteous\" I John 3:4-10",
         "url": "https://www.youtube.com/watch?v=WhaPo-g3nqA&t=1114"
+      },
+      {
+        "book": "1 John",
+        "chapter": 3,
+        "verse": 5,
+        "reference_text": "1 John 3:5",
+        "context": "He did no sin",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2488.2999877929688,
+        "end_time": 2565.2999877929688,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2488"
       },
       {
         "book": "1 John",
@@ -16510,6 +16615,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Do Good\"  James 4:17",
         "url": "https://www.youtube.com/watch?v=381OiXEwp68&t=2805"
+      },
+      {
+        "book": "1 John",
+        "chapter": 1,
+        "verse": 9,
+        "reference_text": "1 John 1:9",
+        "context": "if we confess our sins, He, God, the Lord Jesus Christ, is faithful to forgive us, to cleanse us from all unrighteousness",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 678.1999969482422,
+        "end_time": 739.5200042724609,
+        "point_summary": "Confession of sin is directed to God alone—who is faithful to forgive and cleanse—not to a human mediator, grounding the rejection of sacramental confession in James 5:16.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=678"
       },
       {
         "book": "1 John",
@@ -34337,6 +34457,126 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"I Have Chosen The Way Of Truth\"  II John 1:1-13",
       "url": "https://www.youtube.com/watch?v=o1Jy7FCh5qo&t=143"
+    },
+    {
+      "book": "1 John",
+      "chapter": 3,
+      "verse": 1,
+      "reference_text": "1 John 3:1",
+      "context": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God",
+      "is_implicit": false,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1443.5,
+      "end_time": 1506.2799987792969,
+      "point_summary": "God's lavish love in adopting believers as His children grounds the confident hope that when Christ appears, they will be made like Him—a certainty meant to sustain endurance under present hardship.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1443"
+    },
+    {
+      "book": "1 John",
+      "chapter": 3,
+      "verse": 1,
+      "reference_text": "1 John 3:1",
+      "context": "Therefore, the world knoweth us not, because it knew Him not. Beloved, now are we the sons of God.",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1506.2799987792969,
+      "end_time": 1581.97998046875,
+      "point_summary": "The Father's love in adopting believers as sons of God grounds the confident expectation that when Christ appears, they will see Him as He is — a hope that sustains endurance through present hardship.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+    },
+    {
+      "book": "1 John",
+      "chapter": 3,
+      "verse": 2,
+      "reference_text": "1 John 3:2",
+      "context": "And it doth not yet appear what we shall be, but we know that when He shall appear, we shall be like Him, for we shall see Him as He is.",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1506.2799987792969,
+      "end_time": 1581.97998046875,
+      "point_summary": "The certain return of Christ — when believers will see Him face to face and be made like Him — is presented as the confident, Word-grounded hope that sustains endurance through present hardship.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+    },
+    {
+      "book": "1 John",
+      "chapter": 3,
+      "verse": 3,
+      "reference_text": "1 John 3:3",
+      "context": "And every man that hath this hope in him purifieth himself, even as he is pure.",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1506.2799987792969,
+      "end_time": 1581.97998046875,
+      "point_summary": "The hope of Christ's appearing—that believers will see Him as He is and be made like Him—is presented as a purifying, confidence-building truth that enables endurance through present hardship.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+    },
+    {
+      "book": "1 John",
+      "chapter": 3,
+      "verse": 5,
+      "reference_text": "1 John 3:5",
+      "context": "He did no sin",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2488.2999877929688,
+      "end_time": 2565.2999877929688,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2488"
+    },
+    {
+      "book": "1 John",
+      "chapter": 1,
+      "verse": 9,
+      "reference_text": "1 John 1:9",
+      "context": "if we confess our sins, He, God, the Lord Jesus Christ, is faithful to forgive us, to cleanse us from all unrighteousness",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 678.1999969482422,
+      "end_time": 739.5200042724609,
+      "point_summary": "Confession of sin is directed to God alone—who is faithful to forgive and cleanse—not to a human mediator, grounding the rejection of sacramental confession in James 5:16.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=678"
+    },
+    {
+      "book": "1 John",
+      "chapter": 2,
+      "verse": 1,
+      "reference_text": "1 John 2:1",
+      "context": "we have an advocate with the Father, Jesus Christ the righteous",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 739.5200042724609,
+      "end_time": 804.1199951171875,
+      "point_summary": "Christ alone serves as our advocate with the Father when we sin, grounding the rejection of human confessional mediation in 1 John 2:1.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=739"
+    },
+    {
+      "book": "1 John",
+      "chapter": 4,
+      "verse": 20,
+      "reference_text": "1 John 4:20",
+      "context": "if you don't love your brother, but you say you love God, what does John say? You lie",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 2933.4200439453125,
+      "end_time": 3009.6600484848022,
+      "point_summary": "Claiming to love God while refusing to reconcile with a brother is self-deception — John's word for it, the sermon notes, is simply \"lie.\"",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2933"
     }
   ]
 }

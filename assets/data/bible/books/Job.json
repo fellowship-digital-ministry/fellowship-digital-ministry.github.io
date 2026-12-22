@@ -1,6 +1,6 @@
 {
   "book": "Job",
-  "total_references": 123,
+  "total_references": 130,
   "chapters": {
     "16": [
       {
@@ -169,6 +169,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "FBC Oakton, VA - July 22, 2020 (Mid-Week Service)",
         "url": "https://www.youtube.com/watch?v=blAWZntFW5E&t=1553"
+      },
+      {
+        "book": "Job",
+        "chapter": 2,
+        "verse": 9,
+        "reference_text": "Job 2:9",
+        "context": "even his wife said, curse God and die",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2194.9600219726562,
+        "end_time": 2267.8800048828125,
+        "point_summary": "Job's wife urging him to \"curse God and die\" is presented as the ultimate pressure to abandon faithfulness, against which Job's endurance without sin stands as the defining mark of his patience.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
       },
       {
         "book": "Job",
@@ -342,6 +357,21 @@
       {
         "book": "Job",
         "chapter": 1,
+        "verse": null,
+        "reference_text": "Job 1",
+        "context": "if you've ever read the book of Job, you read those first couple of chapters, really chapter number one, just read that",
+        "is_implicit": false,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2123.279998779297,
+        "end_time": 2191.740020751953,
+        "point_summary": "Job's suffering is presented as a pattern of relentless, compounding loss—one wave of bad news arriving before the last messenger departs—making him a biblical benchmark for what endurance under affliction actually looks like.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2123"
+      },
+      {
+        "book": "Job",
+        "chapter": 1,
         "verse": 1,
         "reference_text": "Job 1:1",
         "context": "if you read the opening book or the opening chapter of the book of Job",
@@ -473,6 +503,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Developing Biblical Perspective\" I Timothy 6:1-10",
         "url": "https://www.youtube.com/watch?v=53lojYZz2_0&t=2778"
+      },
+      {
+        "book": "Job",
+        "chapter": 1,
+        "verse": 22,
+        "reference_text": "Job 1:22",
+        "context": "in all this, Job sinned not, nor charged God foolishly",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2267.8800048828125,
+        "end_time": 2344.9400024414062,
+        "point_summary": "Job's faithfulness through catastrophic loss — \"in all this, Job sinned not, nor charged God foolishly\" — is presented as the defining proof that endurance under trial does not require charging God with wrongdoing.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2267"
       }
     ],
     "4": [
@@ -942,6 +987,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Peace Of God\"  John 14:27",
         "url": "https://www.youtube.com/watch?v=BVKCM6yyZSM&t=1132"
+      },
+      {
+        "book": "Job",
+        "chapter": 14,
+        "verse": 1,
+        "reference_text": "Job 14:1",
+        "context": "man that's born of woman is a few days and full of trouble",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 515.0,
+        "end_time": 577.0,
+        "point_summary": "Trouble and hardship are simply part of life in a fallen world, as Job's own words confirm: man is born to few days and full of trouble.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=515"
+      },
+      {
+        "book": "Job",
+        "chapter": 14,
+        "verse": 1,
+        "reference_text": "Job 14:1",
+        "context": "man that is born of woman is a few days and full of trouble",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 854.4400024414062,
+        "end_time": 913.9599914550781,
+        "point_summary": "Human life is marked by trouble and hardship, grounding the call to pray in verse 13 in the universal condition described in Job 14:1.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=854"
       }
     ],
     "23": [
@@ -1019,6 +1094,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Flee, Follow, Fight\" I Timothy 6:11-12",
         "url": "https://www.youtube.com/watch?v=VUxY_FF000Q&t=0"
+      },
+      {
+        "book": "Job",
+        "chapter": 23,
+        "verse": 10,
+        "reference_text": "Job 23:10",
+        "context": "when I'm tried, I'm gonna come forth as gold",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2194.9600219726562,
+        "end_time": 2267.8800048828125,
+        "point_summary": "Job's suffering was not punitive but developmental — God's refining process, as Job himself declared, would bring him forth as gold.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
       },
       {
         "book": "Job",
@@ -1877,6 +1967,23 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "The Ice Age",
         "url": "https://www.youtube.com/watch?v=fbc-2020-03-01pm-the-ice-age&t=717"
+      }
+    ],
+    "5": [
+      {
+        "book": "Job",
+        "chapter": 5,
+        "verse": 11,
+        "reference_text": "Job 5:11",
+        "context": "you have heard of the patience of Job",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 2194.9600219726562,
+        "end_time": 2267.8800048828125,
+        "point_summary": "Job's endurance through catastrophic loss—including the counsel of miserable comforters and his wife's despair—is presented as the biblical pattern of remaining faithful without charging God foolishly.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
       }
     ]
   },
@@ -3725,6 +3832,111 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Do Good\"  James 4:17",
       "url": "https://www.youtube.com/watch?v=381OiXEwp68&t=2016"
+    },
+    {
+      "book": "Job",
+      "chapter": 1,
+      "verse": null,
+      "reference_text": "Job 1",
+      "context": "if you've ever read the book of Job, you read those first couple of chapters, really chapter number one, just read that",
+      "is_implicit": false,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2123.279998779297,
+      "end_time": 2191.740020751953,
+      "point_summary": "Job's suffering is presented as a pattern of relentless, compounding loss—one wave of bad news arriving before the last messenger departs—making him a biblical benchmark for what endurance under affliction actually looks like.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2123"
+    },
+    {
+      "book": "Job",
+      "chapter": 23,
+      "verse": 10,
+      "reference_text": "Job 23:10",
+      "context": "when I'm tried, I'm gonna come forth as gold",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2194.9600219726562,
+      "end_time": 2267.8800048828125,
+      "point_summary": "Job's suffering was not punitive but developmental — God's refining process, as Job himself declared, would bring him forth as gold.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
+    },
+    {
+      "book": "Job",
+      "chapter": 5,
+      "verse": 11,
+      "reference_text": "Job 5:11",
+      "context": "you have heard of the patience of Job",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2194.9600219726562,
+      "end_time": 2267.8800048828125,
+      "point_summary": "Job's endurance through catastrophic loss—including the counsel of miserable comforters and his wife's despair—is presented as the biblical pattern of remaining faithful without charging God foolishly.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
+    },
+    {
+      "book": "Job",
+      "chapter": 2,
+      "verse": 9,
+      "reference_text": "Job 2:9",
+      "context": "even his wife said, curse God and die",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2194.9600219726562,
+      "end_time": 2267.8800048828125,
+      "point_summary": "Job's wife urging him to \"curse God and die\" is presented as the ultimate pressure to abandon faithfulness, against which Job's endurance without sin stands as the defining mark of his patience.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2194"
+    },
+    {
+      "book": "Job",
+      "chapter": 1,
+      "verse": 22,
+      "reference_text": "Job 1:22",
+      "context": "in all this, Job sinned not, nor charged God foolishly",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 2267.8800048828125,
+      "end_time": 2344.9400024414062,
+      "point_summary": "Job's faithfulness through catastrophic loss — \"in all this, Job sinned not, nor charged God foolishly\" — is presented as the defining proof that endurance under trial does not require charging God with wrongdoing.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=2267"
+    },
+    {
+      "book": "Job",
+      "chapter": 14,
+      "verse": 1,
+      "reference_text": "Job 14:1",
+      "context": "man that's born of woman is a few days and full of trouble",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 515.0,
+      "end_time": 577.0,
+      "point_summary": "Trouble and hardship are simply part of life in a fallen world, as Job's own words confirm: man is born to few days and full of trouble.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=515"
+    },
+    {
+      "book": "Job",
+      "chapter": 14,
+      "verse": 1,
+      "reference_text": "Job 14:1",
+      "context": "man that is born of woman is a few days and full of trouble",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 854.4400024414062,
+      "end_time": 913.9599914550781,
+      "point_summary": "Human life is marked by trouble and hardship, grounding the call to pray in verse 13 in the universal condition described in Job 14:1.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=854"
     }
   ]
 }

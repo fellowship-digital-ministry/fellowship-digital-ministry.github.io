@@ -1,6 +1,6 @@
 {
   "book": "Revelation",
-  "total_references": 1686,
+  "total_references": 1687,
   "chapters": {
     "3": [
       {
@@ -17564,6 +17564,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"In Heaven - Part One\"   Revelation 4:2-11",
         "url": "https://www.youtube.com/watch?v=p7s9XgLeAg0&t=1003"
+      },
+      {
+        "book": "Revelation",
+        "chapter": 4,
+        "verse": 1,
+        "reference_text": "Revelation 4",
+        "context": "as we look at Revelation chapter four",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 2375.5,
+        "end_time": 2436.5000076293945,
+        "point_summary": "The crowns awarded at the judgment seat of Christ are not eternal possessions but will be cast back at the feet of God, as Revelation 4 illustrates.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2375"
       },
       {
         "book": "Revelation",
@@ -50631,6 +50646,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2380"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 4,
+      "verse": 1,
+      "reference_text": "Revelation 4",
+      "context": "as we look at Revelation chapter four",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 2375.5,
+      "end_time": 2436.5000076293945,
+      "point_summary": "The crowns awarded at the judgment seat of Christ are not eternal possessions but will be cast back at the feet of God, as Revelation 4 illustrates.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2375"
     }
   ]
 }

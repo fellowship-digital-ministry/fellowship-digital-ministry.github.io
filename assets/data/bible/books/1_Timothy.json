@@ -1,6 +1,6 @@
 {
   "book": "1_Timothy",
-  "total_references": 603,
+  "total_references": 606,
   "chapters": {
     "2": [
       {
@@ -647,6 +647,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "Conquering Doubt",
         "url": "https://www.youtube.com/watch?v=fbc-2026-03-25mw-conquering-doubt&t=838"
+      },
+      {
+        "book": "1 Timothy",
+        "chapter": 2,
+        "verse": 1,
+        "reference_text": "First Timothy",
+        "context": "You read the book of First Timothy and you find there's an emphasis on the priority of prayer. First of all, prayer and supplications",
+        "is_implicit": false,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 131.0800018310547,
+        "end_time": 193.75999450683594,
+        "point_summary": "Prayer's biblical priority is underscored by 1 Timothy 2:1's call to make supplications first of all, illustrating that prayer is not incidental but foundational to the life of the church.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=131"
       },
       {
         "book": "1 Timothy",
@@ -1562,6 +1577,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Stand In Awe, And Sin Not\"  Psalm 4:4",
         "url": "https://www.youtube.com/watch?v=bmFntBlBAtY&t=1706"
+      },
+      {
+        "book": "1 Timothy",
+        "chapter": 2,
+        "verse": 5,
+        "reference_text": "1 Timothy 2:5",
+        "context": "there's one mediator between God and man, the man Christ Jesus",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 836.9199981689453,
+        "end_time": 897.7200012207031,
+        "point_summary": "Christ's singular mediatorial role (1 Tim. 2:5) grounds the believer's confidence to pray in affliction, since Jesus as the one Mediator has opened a new and living way into God's presence.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
+      },
+      {
+        "book": "1 Timothy",
+        "chapter": 2,
+        "verse": 5,
+        "reference_text": "1 Timothy 2:5",
+        "context": "there's one mediator between God and man, the man Christ Jesus",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 678.1999969482422,
+        "end_time": 739.5200042724609,
+        "point_summary": "Christ alone as the one mediator between God and man rules out any human intermediary in confession, grounding the \"confess to one another\" of James 5:16 in mutual horizontal reconciliation rather than sacramental absolution.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=678"
       },
       {
         "book": "1 Timothy",
@@ -18109,6 +18154,51 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Words of Knowledge\"  Proverbs 19:27",
       "url": "https://www.youtube.com/watch?v=pj3f7Vssgas&t=1960"
+    },
+    {
+      "book": "1 Timothy",
+      "chapter": 2,
+      "verse": 5,
+      "reference_text": "1 Timothy 2:5",
+      "context": "there's one mediator between God and man, the man Christ Jesus",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 836.9199981689453,
+      "end_time": 897.7200012207031,
+      "point_summary": "Christ's singular mediatorial role (1 Tim. 2:5) grounds the believer's confidence to pray in affliction, since Jesus as the one Mediator has opened a new and living way into God's presence.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=836"
+    },
+    {
+      "book": "1 Timothy",
+      "chapter": 2,
+      "verse": 1,
+      "reference_text": "First Timothy",
+      "context": "You read the book of First Timothy and you find there's an emphasis on the priority of prayer. First of all, prayer and supplications",
+      "is_implicit": false,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 131.0800018310547,
+      "end_time": 193.75999450683594,
+      "point_summary": "Prayer's biblical priority is underscored by 1 Timothy 2:1's call to make supplications first of all, illustrating that prayer is not incidental but foundational to the life of the church.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=131"
+    },
+    {
+      "book": "1 Timothy",
+      "chapter": 2,
+      "verse": 5,
+      "reference_text": "1 Timothy 2:5",
+      "context": "there's one mediator between God and man, the man Christ Jesus",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 678.1999969482422,
+      "end_time": 739.5200042724609,
+      "point_summary": "Christ alone as the one mediator between God and man rules out any human intermediary in confession, grounding the \"confess to one another\" of James 5:16 in mutual horizontal reconciliation rather than sacramental absolution.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=678"
     }
   ]
 }

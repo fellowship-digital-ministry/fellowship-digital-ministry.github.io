@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "complete": true,
-  "updated_at": "2026-11-23T14:08:10Z",
+  "updated_at": "2026-12-22T15:23:59Z",
   "source": "https://sermon-search-api-8fok.onrender.com",
   "books": 67,
-  "total_references": 42326,
-  "content_sha256": "f74b259781153cfc7499ec9c764bdad91f22eff2e5b3b050d8a8a78d5109a793"
+  "total_references": 42782,
+  "content_sha256": "6f5b7d9cf03cb7598e00d323e637b6885f47fe8b7d2e6e5a445015dc6222c4f2"
 }

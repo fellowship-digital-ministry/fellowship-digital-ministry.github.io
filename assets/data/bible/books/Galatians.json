@@ -1,6 +1,6 @@
 {
   "book": "Galatians",
-  "total_references": 714,
+  "total_references": 718,
   "chapters": {
     "2": [
       {
@@ -1037,6 +1037,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Humble Yourselves\"  James 4:10",
         "url": "https://www.youtube.com/watch?v=5WkuygO7LrM&t=1922"
+      },
+      {
+        "book": "Galatians",
+        "chapter": 2,
+        "verse": 20,
+        "reference_text": "Galatians 2:20",
+        "context": "I am crucified with Christ",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 2125.0,
+        "end_time": 2184.1199951171875,
+        "point_summary": "Paul's declaration \"I am crucified with Christ\" is cited as a call to the same crucified, obedient life he modeled—dying to self daily in order to live for God's glory.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2125"
       },
       {
         "book": "Galatians",
@@ -6447,6 +6462,21 @@
       {
         "book": "Galatians",
         "chapter": 5,
+        "verse": 16,
+        "reference_text": "if we walk in the spirit, we shall not fulfill the lust of the flesh",
+        "context": "God tells us that if we walk in the spirit, we shall not fulfill the lust of the flesh",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 2264.560028076172,
+        "end_time": 2328.3200073242188,
+        "point_summary": "Walking in the Spirit—not eradicating the flesh, but refusing to fulfill its lusts—is the practical righteousness that keeps sin from hindering prayer.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2264"
+      },
+      {
+        "book": "Galatians",
+        "chapter": 5,
         "verse": 17,
         "reference_text": "Galatians 5:17",
         "context": "for the flesh lusteth against the Spirit, and the Spirit against the flesh, and these are contrary the one to the other, so that ye cannot do the things that ye would.",
@@ -7238,6 +7268,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Biblical Response To Worldliness - Part 2\"  James 4:6-10",
         "url": "https://www.youtube.com/watch?v=Z1UCPWdB4J4&t=1209"
+      },
+      {
+        "book": "Galatians",
+        "chapter": 5,
+        "verse": 22,
+        "reference_text": "Galatians 5:22",
+        "context": "the fruit of the Spirit, love, joy, peace, long-suffering",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 578.0,
+        "end_time": 644.5999984741211,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=578"
       },
       {
         "book": "Galatians",
@@ -8830,6 +8875,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Abraham Made A Great Feast\" Genesis 21:8-21",
         "url": "https://www.youtube.com/watch?v=Zt0gPTUWrio&t=1369"
+      },
+      {
+        "book": "Galatians",
+        "chapter": 4,
+        "verse": 22,
+        "reference_text": "put off the old man and put on the new man",
+        "context": "And God tells us that we're to put off the old man and put on the new man",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 2264.560028076172,
+        "end_time": 2328.3200073242188,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2264"
       },
       {
         "book": "Galatians",
@@ -21437,6 +21497,66 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=1977"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 2,
+      "verse": 20,
+      "reference_text": "Galatians 2:20",
+      "context": "I am crucified with Christ",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 2125.0,
+      "end_time": 2184.1199951171875,
+      "point_summary": "Paul's declaration \"I am crucified with Christ\" is cited as a call to the same crucified, obedient life he modeled—dying to self daily in order to live for God's glory.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2125"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 5,
+      "verse": 22,
+      "reference_text": "Galatians 5:22",
+      "context": "the fruit of the Spirit, love, joy, peace, long-suffering",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 578.0,
+      "end_time": 644.5999984741211,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=578"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 4,
+      "verse": 22,
+      "reference_text": "put off the old man and put on the new man",
+      "context": "And God tells us that we're to put off the old man and put on the new man",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 2264.560028076172,
+      "end_time": 2328.3200073242188,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2264"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 5,
+      "verse": 16,
+      "reference_text": "if we walk in the spirit, we shall not fulfill the lust of the flesh",
+      "context": "God tells us that if we walk in the spirit, we shall not fulfill the lust of the flesh",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 2264.560028076172,
+      "end_time": 2328.3200073242188,
+      "point_summary": "Walking in the Spirit—not eradicating the flesh, but refusing to fulfill its lusts—is the practical righteousness that keeps sin from hindering prayer.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2264"
     }
   ]
 }

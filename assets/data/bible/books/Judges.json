@@ -1,6 +1,6 @@
 {
   "book": "Judges",
-  "total_references": 162,
+  "total_references": 163,
   "chapters": {
     "21": [
       {
@@ -2440,6 +2440,21 @@
       }
     ],
     "5": [
+      {
+        "book": "Judges",
+        "chapter": 5,
+        "verse": 1,
+        "reference_text": "Judges 5",
+        "context": "You could look at Judges 5",
+        "is_implicit": false,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 2039.8400115966797,
+        "end_time": 2118.5800170898438,
+        "point_summary": "Judges 5 is cited as a parallel example of God's people singing and rejoicing after victory, illustrating the \"merry—sing psalms\" pattern James 5:13 commands.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=2039"
+      },
       {
         "book": "Judges",
         "chapter": 5,
@@ -4887,6 +4902,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Do Good\"  James 4:17",
       "url": "https://www.youtube.com/watch?v=381OiXEwp68&t=453"
+    },
+    {
+      "book": "Judges",
+      "chapter": 5,
+      "verse": 1,
+      "reference_text": "Judges 5",
+      "context": "You could look at Judges 5",
+      "is_implicit": false,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 2039.8400115966797,
+      "end_time": 2118.5800170898438,
+      "point_summary": "Judges 5 is cited as a parallel example of God's people singing and rejoicing after victory, illustrating the \"merry—sing psalms\" pattern James 5:13 commands.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=2039"
     }
   ]
 }

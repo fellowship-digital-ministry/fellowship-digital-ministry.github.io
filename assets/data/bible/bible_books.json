@@ -2,111 +2,111 @@
   "books": [
     {
       "book": "Genesis",
-      "count": 4541
+      "count": 4542
     },
     {
       "book": "John",
-      "count": 3042
+      "count": 3046
     },
     {
       "book": "Psalms",
-      "count": 2840
+      "count": 2852
     },
     {
       "book": "Acts",
-      "count": 2292
+      "count": 2349
     },
     {
       "book": "Hebrews",
-      "count": 2041
+      "count": 2065
     },
     {
       "book": "2_Corinthians",
-      "count": 1876
+      "count": 1883
     },
     {
       "book": "Romans",
-      "count": 1782
+      "count": 1792
     },
     {
       "book": "Revelation",
-      "count": 1686
+      "count": 1687
     },
     {
       "book": "1_Corinthians",
-      "count": 1634
+      "count": 1650
     },
     {
       "book": "Matthew",
-      "count": 1559
+      "count": 1570
     },
     {
       "book": "Ephesians",
-      "count": 1508
+      "count": 1513
     },
     {
       "book": "James",
-      "count": 1156
+      "count": 1268
     },
     {
       "book": "1_John",
-      "count": 1144
+      "count": 1152
     },
     {
       "book": "2_Timothy",
-      "count": 1016
-    },
-    {
-      "book": "1_Peter",
-      "count": 974
+      "count": 1026
     },
     {
       "book": "Exodus",
-      "count": 935
+      "count": 1004
+    },
+    {
+      "book": "1_Peter",
+      "count": 1002
     },
     {
       "book": "Luke",
-      "count": 905
+      "count": 909
     },
     {
       "book": "Philippians",
-      "count": 788
+      "count": 793
     },
     {
       "book": "1_Thessalonians",
-      "count": 752
+      "count": 753
     },
     {
       "book": "Galatians",
-      "count": 714
+      "count": 718
     },
     {
       "book": "Colossians",
-      "count": 699
+      "count": 700
     },
     {
       "book": "Proverbs",
-      "count": 633
+      "count": 634
     },
     {
       "book": "1_Timothy",
-      "count": 603
-    },
-    {
-      "book": "Isaiah",
-      "count": 522
+      "count": 606
     },
     {
       "book": "Psalm",
-      "count": 516
+      "count": 526
+    },
+    {
+      "book": "Isaiah",
+      "count": 524
+    },
+    {
+      "book": "Mark",
+      "count": 446
     },
     {
       "book": "2_Kings",
       "count": 444
-    },
-    {
-      "book": "Mark",
-      "count": 443
     },
     {
       "book": "2_Peter",
@@ -118,11 +118,11 @@
     },
     {
       "book": "1_Samuel",
-      "count": 395
+      "count": 398
     },
     {
       "book": "Jeremiah",
-      "count": 368
+      "count": 371
     },
     {
       "book": "Joshua",
@@ -130,23 +130,23 @@
     },
     {
       "book": "Nehemiah",
-      "count": 281
-    },
-    {
-      "book": "Numbers",
-      "count": 257
+      "count": 282
     },
     {
       "book": "Daniel",
-      "count": 248
+      "count": 265
+    },
+    {
+      "book": "Numbers",
+      "count": 258
     },
     {
       "book": "1_Kings",
-      "count": 234
+      "count": 241
     },
     {
       "book": "2_Chronicles",
-      "count": 225
+      "count": 226
     },
     {
       "book": "Leviticus",
@@ -162,15 +162,15 @@
     },
     {
       "book": "Titus",
-      "count": 186
+      "count": 188
     },
     {
       "book": "Judges",
-      "count": 162
+      "count": 163
     },
     {
       "book": "Job",
-      "count": 123
+      "count": 130
     },
     {
       "book": "Jude",
@@ -193,12 +193,12 @@
       "count": 81
     },
     {
-      "book": "Ezra",
-      "count": 71
+      "book": "2_Samuel",
+      "count": 74
     },
     {
-      "book": "2_Samuel",
-      "count": 70
+      "book": "Ezra",
+      "count": 71
     },
     {
       "book": "Lamentations",
@@ -221,11 +221,11 @@
       "count": 35
     },
     {
-      "book": "3_John",
+      "book": "Esther",
       "count": 34
     },
     {
-      "book": "Esther",
+      "book": "3_John",
       "count": 34
     },
     {
@@ -237,11 +237,11 @@
       "count": 30
     },
     {
-      "book": "2_John",
+      "book": "Philemon",
       "count": 26
     },
     {
-      "book": "Philemon",
+      "book": "2_John",
       "count": 26
     },
     {
@@ -270,5 +270,5 @@
     }
   ],
   "total_books": 67,
-  "total_references": 42326
+  "total_references": 42782
 }

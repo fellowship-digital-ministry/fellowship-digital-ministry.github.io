@@ -1,6 +1,6 @@
 {
   "book": "Philippians",
-  "total_references": 788,
+  "total_references": 793,
   "chapters": {
     "2": [
       {
@@ -6175,6 +6175,51 @@
       {
         "book": "Philippians",
         "chapter": 4,
+        "verse": 6,
+        "reference_text": "Philippians 4:6",
+        "context": "take our burdens to the Lord and he said this, and leave it there",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 897.7200012207031,
+        "end_time": 977.2000122070312,
+        "point_summary": "Neglecting prayer in affliction—turning to people instead of God—contradicts the direct, unhindered access to the throne of grace secured by Christ's atoning work.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=897"
+      },
+      {
+        "book": "Philippians",
+        "chapter": 4,
+        "verse": 6,
+        "reference_text": "Philippians 4:6",
+        "context": "take it to the Lord in prayer",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 193.75999450683594,
+        "end_time": 262.5199890136719,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=193"
+      },
+      {
+        "book": "Philippians",
+        "chapter": 4,
+        "verse": 6,
+        "reference_text": "everything by prayer",
+        "context": "Pray without ceasing and everything by prayer",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 1844.0400199890137,
+        "end_time": 1907.0600204467773,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1844"
+      },
+      {
+        "book": "Philippians",
+        "chapter": 4,
         "verse": 7,
         "reference_text": "Philippians 4:7",
         "context": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
@@ -7236,6 +7281,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Biblical Response To Worldliness - Part 2\"  James 4:6-10",
         "url": "https://www.youtube.com/watch?v=Z1UCPWdB4J4&t=936"
+      },
+      {
+        "book": "Philippians",
+        "chapter": 4,
+        "verse": 8,
+        "reference_text": "Philippians 4:8",
+        "context": "In Philippians 4, in verse number 8, he says, think on these things",
+        "is_implicit": false,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1713.7999877929688,
+        "end_time": 1784.9199829101562,
+        "point_summary": "Philippians 4:8's command to think on worthy things is cited as scriptural precedent for James's pastoral strategy of redirecting troubled believers' thought-lives away from consuming anxieties toward God-appointed subjects.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1713"
       },
       {
         "book": "Philippians",
@@ -11288,6 +11348,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "I Have Finished My Course",
         "url": "https://www.youtube.com/watch?v=fbc-2024-11-24am-i-have-finished-my-course&t=261"
+      },
+      {
+        "book": "Philippians",
+        "chapter": 1,
+        "verse": 21,
+        "reference_text": "Philippians 1:21",
+        "context": "for me to live as Christ and to die as gain",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 2125.0,
+        "end_time": 2184.1199951171875,
+        "point_summary": "Living for Christ as the consuming purpose of daily life—not merely the hope of heaven—is the point drawn from Paul's declaration that \"to live is Christ and to die is gain.\"",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2125"
       },
       {
         "book": "Philippians",
@@ -23653,6 +23728,81 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2449"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 8,
+      "reference_text": "Philippians 4:8",
+      "context": "In Philippians 4, in verse number 8, he says, think on these things",
+      "is_implicit": false,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1713.7999877929688,
+      "end_time": 1784.9199829101562,
+      "point_summary": "Philippians 4:8's command to think on worthy things is cited as scriptural precedent for James's pastoral strategy of redirecting troubled believers' thought-lives away from consuming anxieties toward God-appointed subjects.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1713"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 1,
+      "verse": 21,
+      "reference_text": "Philippians 1:21",
+      "context": "for me to live as Christ and to die as gain",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 2125.0,
+      "end_time": 2184.1199951171875,
+      "point_summary": "Living for Christ as the consuming purpose of daily life—not merely the hope of heaven—is the point drawn from Paul's declaration that \"to live is Christ and to die is gain.\"",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2125"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 6,
+      "reference_text": "Philippians 4:6",
+      "context": "take our burdens to the Lord and he said this, and leave it there",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 897.7200012207031,
+      "end_time": 977.2000122070312,
+      "point_summary": "Neglecting prayer in affliction—turning to people instead of God—contradicts the direct, unhindered access to the throne of grace secured by Christ's atoning work.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=897"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 6,
+      "reference_text": "Philippians 4:6",
+      "context": "take it to the Lord in prayer",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 193.75999450683594,
+      "end_time": 262.5199890136719,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=193"
+    },
+    {
+      "book": "Philippians",
+      "chapter": 4,
+      "verse": 6,
+      "reference_text": "everything by prayer",
+      "context": "Pray without ceasing and everything by prayer",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 1844.0400199890137,
+      "end_time": 1907.0600204467773,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1844"
     }
   ]
 }

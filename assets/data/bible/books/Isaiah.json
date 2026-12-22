@@ -1,6 +1,6 @@
 {
   "book": "Isaiah",
-  "total_references": 522,
+  "total_references": 524,
   "chapters": {
     "6": [
       {
@@ -827,6 +827,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Biblical Response To Worldliness - Part 1\" James 4:6-10",
         "url": "https://www.youtube.com/watch?v=pguzDbTJCFM&t=369"
+      },
+      {
+        "book": "Isaiah",
+        "chapter": 6,
+        "verse": 1,
+        "reference_text": "Isaiah 6",
+        "context": "We look at Isaiah when he said that in Isaiah 6. He said that, that prayer of surrender, that commitment of surrender, before he knew what the task would be. He saw God in all of His glory, high, holy, and lifted up. His train did fill the temple. And he says, here am I, send me.",
+        "is_implicit": false,
+        "video_id": "TvdBcFNB_SM",
+        "start_time": 381.5199890136719,
+        "end_time": 447.6400146484375,
+        "point_summary": "Isaiah's surrender in Isaiah 6 is cited as a model of yielded commitment—offering oneself to God's call before knowing the task, because God has sovereign right to redirect those already in His service.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+        "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=381"
       },
       {
         "book": "Isaiah",
@@ -1742,6 +1757,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Humble Yourselves\"  James 4:10",
         "url": "https://www.youtube.com/watch?v=5WkuygO7LrM&t=966"
+      },
+      {
+        "book": "Isaiah",
+        "chapter": 6,
+        "verse": 8,
+        "reference_text": "Isaiah 6:8",
+        "context": "here am I, send me",
+        "is_implicit": true,
+        "video_id": "TvdBcFNB_SM",
+        "start_time": 381.5199890136719,
+        "end_time": 447.6400146484375,
+        "point_summary": "Isaiah's \"Here am I, send me\" is held up as a model of unconditional surrender—committing to God's call before knowing what the task would be.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+        "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=381"
       },
       {
         "book": "Isaiah",
@@ -15745,6 +15775,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"God Hath Not Given Us The Spirit Of Fear\"  II Timothy 1:7",
       "url": "https://www.youtube.com/watch?v=fLU-33BSzYo&t=1826"
+    },
+    {
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 1,
+      "reference_text": "Isaiah 6",
+      "context": "We look at Isaiah when he said that in Isaiah 6. He said that, that prayer of surrender, that commitment of surrender, before he knew what the task would be. He saw God in all of His glory, high, holy, and lifted up. His train did fill the temple. And he says, here am I, send me.",
+      "is_implicit": false,
+      "video_id": "TvdBcFNB_SM",
+      "start_time": 381.5199890136719,
+      "end_time": 447.6400146484375,
+      "point_summary": "Isaiah's surrender in Isaiah 6 is cited as a model of yielded commitment—offering oneself to God's call before knowing the task, because God has sovereign right to redirect those already in His service.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+      "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=381"
+    },
+    {
+      "book": "Isaiah",
+      "chapter": 6,
+      "verse": 8,
+      "reference_text": "Isaiah 6:8",
+      "context": "here am I, send me",
+      "is_implicit": true,
+      "video_id": "TvdBcFNB_SM",
+      "start_time": 381.5199890136719,
+      "end_time": 447.6400146484375,
+      "point_summary": "Isaiah's \"Here am I, send me\" is held up as a model of unconditional surrender—committing to God's call before knowing what the task would be.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+      "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=381"
     }
   ]
 }

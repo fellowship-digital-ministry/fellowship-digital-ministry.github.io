@@ -1,6 +1,6 @@
 {
   "book": "Numbers",
-  "total_references": 257,
+  "total_references": 258,
   "chapters": {
     "11": [
       {
@@ -559,6 +559,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"He Is Worthy To Receive Praise\"  Revelation 4:10-11",
         "url": "https://www.youtube.com/watch?v=NfR3xsE5fDc&t=713"
+      },
+      {
+        "book": "Numbers",
+        "chapter": 21,
+        "verse": 5,
+        "reference_text": "Numbers 21:5",
+        "context": "My soul loatheth this light bread",
+        "is_implicit": true,
+        "video_id": "mtYo5Rj3Cto",
+        "start_time": 1901.9600067138672,
+        "end_time": 1971.3400115966797,
+        "point_summary": "Israel's pattern in the wilderness was to murmur and complain against God's provision rather than pray, even after witnessing extraordinary divine miracles firsthand.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+        "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=1901"
       },
       {
         "book": "Numbers",
@@ -7757,6 +7772,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=1459"
+    },
+    {
+      "book": "Numbers",
+      "chapter": 21,
+      "verse": 5,
+      "reference_text": "Numbers 21:5",
+      "context": "My soul loatheth this light bread",
+      "is_implicit": true,
+      "video_id": "mtYo5Rj3Cto",
+      "start_time": 1901.9600067138672,
+      "end_time": 1971.3400115966797,
+      "point_summary": "Israel's pattern in the wilderness was to murmur and complain against God's provision rather than pray, even after witnessing extraordinary divine miracles firsthand.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Mountains and Valleys\"  James 5:13",
+      "url": "https://www.youtube.com/watch?v=mtYo5Rj3Cto&t=1901"
     }
   ]
 }

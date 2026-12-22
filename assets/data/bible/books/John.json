@@ -1,6 +1,6 @@
 {
   "book": "John",
-  "total_references": 3042,
+  "total_references": 3046,
   "chapters": {
     "14": [
       {
@@ -2852,6 +2852,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
         "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2524"
+      },
+      {
+        "book": "John",
+        "chapter": 14,
+        "verse": 3,
+        "reference_text": "John 14:3",
+        "context": "He's given us the promise that He's going to come back and receive us unto Himself that where He is, we may be also",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 2184.1199951171875,
+        "end_time": 2254.5599975585938,
+        "point_summary": "God's promise to return and receive believers unto Himself (John 14:3) grounds the assurance of heaven, but the pressing question the sermon raises is whether believers will live for Him today.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2184"
       },
       {
         "book": "John",
@@ -11605,6 +11620,21 @@
       {
         "book": "John",
         "chapter": 11,
+        "verse": 11,
+        "reference_text": "John 11:11",
+        "context": "Remember when Lazarus was dead, he said to his disciples, Lazarus is asleep.",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 1400.02001953125,
+        "end_time": 1464.02001953125,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1400"
+      },
+      {
+        "book": "John",
+        "chapter": 11,
         "verse": 12,
         "reference_text": "John 11:12",
         "context": "Then said his disciples, Lord, if he sleep, he shall do well.",
@@ -16555,6 +16585,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Marvel At Jesus\" Matthew 8:23-27",
         "url": "https://www.youtube.com/watch?v=BGQCm4jm-rE&t=1247"
+      },
+      {
+        "book": "John",
+        "chapter": 17,
+        "verse": 1,
+        "reference_text": "John 17",
+        "context": "The Lord Jesus Christ in John 17, you can read as he prayed, as he was there in the garden.",
+        "is_implicit": false,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 131.0800018310547,
+        "end_time": 193.75999450683594,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=131"
       },
       {
         "book": "John",
@@ -29643,6 +29688,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"In Heaven - Part Two\"  Revelation 4:2-11",
         "url": "https://www.youtube.com/watch?v=jrB0HUzN1FE&t=1255"
+      },
+      {
+        "book": "John",
+        "chapter": 4,
+        "verse": 24,
+        "reference_text": "John 4:24",
+        "context": "we would worship him in spirit and in truth",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 193.75999450683594,
+        "end_time": 262.5199890136719,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=193"
       },
       {
         "book": "John",
@@ -91307,6 +91367,66 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part One\" Nehemiah 9:1-15",
       "url": "https://www.youtube.com/watch?v=HYeUBdxk7xg&t=2524"
+    },
+    {
+      "book": "John",
+      "chapter": 14,
+      "verse": 3,
+      "reference_text": "John 14:3",
+      "context": "He's given us the promise that He's going to come back and receive us unto Himself that where He is, we may be also",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 2184.1199951171875,
+      "end_time": 2254.5599975585938,
+      "point_summary": "God's promise to return and receive believers unto Himself (John 14:3) grounds the assurance of heaven, but the pressing question the sermon raises is whether believers will live for Him today.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2184"
+    },
+    {
+      "book": "John",
+      "chapter": 17,
+      "verse": 1,
+      "reference_text": "John 17",
+      "context": "The Lord Jesus Christ in John 17, you can read as he prayed, as he was there in the garden.",
+      "is_implicit": false,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 131.0800018310547,
+      "end_time": 193.75999450683594,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=131"
+    },
+    {
+      "book": "John",
+      "chapter": 4,
+      "verse": 24,
+      "reference_text": "John 4:24",
+      "context": "we would worship him in spirit and in truth",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 193.75999450683594,
+      "end_time": 262.5199890136719,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=193"
+    },
+    {
+      "book": "John",
+      "chapter": 11,
+      "verse": 11,
+      "reference_text": "John 11:11",
+      "context": "Remember when Lazarus was dead, he said to his disciples, Lazarus is asleep.",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 1400.02001953125,
+      "end_time": 1464.02001953125,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1400"
     }
   ]
 }

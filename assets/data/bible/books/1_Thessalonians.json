@@ -1,6 +1,6 @@
 {
   "book": "1_Thessalonians",
-  "total_references": 752,
+  "total_references": 753,
   "chapters": {
     "5": [
       {
@@ -2327,6 +2327,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "Ponder The Promises",
         "url": "https://www.youtube.com/watch?v=fbc-2024-05-01mw-ponder-the-promises&t=1258"
+      },
+      {
+        "book": "1 Thessalonians",
+        "chapter": 5,
+        "verse": 17,
+        "reference_text": "Pray without ceasing",
+        "context": "Pray without ceasing and everything by prayer",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 1844.0400199890137,
+        "end_time": 1907.0600204467773,
+        "point_summary": "Consistent with the broader call to pray without ceasing, prayer is affirmed here as a standing obligation for believers, not an occasional resort.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1844"
       },
       {
         "book": "1 Thessalonians",
@@ -22575,6 +22590,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"I Have Chosen The Way Of Truth\"  II John 1:1-13",
       "url": "https://www.youtube.com/watch?v=o1Jy7FCh5qo&t=1589"
+    },
+    {
+      "book": "1 Thessalonians",
+      "chapter": 5,
+      "verse": 17,
+      "reference_text": "Pray without ceasing",
+      "context": "Pray without ceasing and everything by prayer",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 1844.0400199890137,
+      "end_time": 1907.0600204467773,
+      "point_summary": "Consistent with the broader call to pray without ceasing, prayer is affirmed here as a standing obligation for believers, not an occasional resort.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1844"
     }
   ]
 }

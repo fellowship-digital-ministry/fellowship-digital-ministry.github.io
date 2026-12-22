@@ -1,6 +1,6 @@
 {
   "book": "Titus",
-  "total_references": 186,
+  "total_references": 188,
   "chapters": {
     "1": [
       {
@@ -407,6 +407,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Seven Lessons From Seven Churches\"  Revelation 2-3",
         "url": "https://www.youtube.com/watch?v=rAbk_dVtRjc&t=1498"
+      },
+      {
+        "book": "Titus",
+        "chapter": 1,
+        "verse": 5,
+        "reference_text": "Titus 1:5",
+        "context": "he was gonna go to Crete, and he was gonna set things in order",
+        "is_implicit": true,
+        "video_id": "TvdBcFNB_SM",
+        "start_time": 1928.3600158691406,
+        "end_time": 1990.6400146484375,
+        "point_summary": "Ordaining elders in every church on the return leg of the first missionary journey established the pattern that later sent Titus to Crete to set things in order and install local leadership.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+        "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=1928"
       },
       {
         "book": "Titus",
@@ -1909,6 +1924,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "Jesus Our Shepherd",
         "url": "https://www.youtube.com/watch?v=fbc-2025-05-21mw-jesus-our-shepherd&t=2079"
+      },
+      {
+        "book": "Titus",
+        "chapter": 2,
+        "verse": 13,
+        "reference_text": "Titus 2:13",
+        "context": "the blessed hope that Titus mentions",
+        "is_implicit": true,
+        "video_id": "7uR61YjDma4",
+        "start_time": 1506.2799987792969,
+        "end_time": 1581.97998046875,
+        "point_summary": "The \"blessed hope\" of Titus 2:13 is a confident expectation grounded in God's Word, not wishful thinking, meant to sustain believers in endurance through present hardship.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+        "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
       },
       {
         "book": "Titus",
@@ -5593,6 +5623,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"The Biblical Response To Worldliness - Part 2\"  James 4:6-10",
       "url": "https://www.youtube.com/watch?v=Z1UCPWdB4J4&t=141"
+    },
+    {
+      "book": "Titus",
+      "chapter": 2,
+      "verse": 13,
+      "reference_text": "Titus 2:13",
+      "context": "the blessed hope that Titus mentions",
+      "is_implicit": true,
+      "video_id": "7uR61YjDma4",
+      "start_time": 1506.2799987792969,
+      "end_time": 1581.97998046875,
+      "point_summary": "The \"blessed hope\" of Titus 2:13 is a confident expectation grounded in God's Word, not wishful thinking, meant to sustain believers in endurance through present hardship.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
+      "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=1506"
+    },
+    {
+      "book": "Titus",
+      "chapter": 1,
+      "verse": 5,
+      "reference_text": "Titus 1:5",
+      "context": "he was gonna go to Crete, and he was gonna set things in order",
+      "is_implicit": true,
+      "video_id": "TvdBcFNB_SM",
+      "start_time": 1928.3600158691406,
+      "end_time": 1990.6400146484375,
+      "point_summary": "Ordaining elders in every church on the return leg of the first missionary journey established the pattern that later sent Titus to Crete to set things in order and install local leadership.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"So They Departed\"  Acts 13:1-5",
+      "url": "https://www.youtube.com/watch?v=TvdBcFNB_SM&t=1928"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "book": "Proverbs",
-  "total_references": 633,
+  "total_references": 634,
   "chapters": {
     "3": [
       {
@@ -3001,6 +3001,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "The Totality Of Scripture",
         "url": "https://www.youtube.com/watch?v=fbc-2024-07-03mw-the-totality-of-scripture&t=1244"
+      },
+      {
+        "book": "Proverbs",
+        "chapter": 22,
+        "verse": 14,
+        "reference_text": "Proverbs 22:14",
+        "context": "the way of transgressors is hard",
+        "is_implicit": true,
+        "video_id": "XgYaxEOoLJE",
+        "start_time": 1464.02001953125,
+        "end_time": 1525.02001953125,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+        "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1464"
       },
       {
         "book": "Proverbs",
@@ -19051,6 +19066,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part Two\"  Nehemiah 9:16-31",
       "url": "https://www.youtube.com/watch?v=oeznXQiYYoo&t=1094"
+    },
+    {
+      "book": "Proverbs",
+      "chapter": 22,
+      "verse": 14,
+      "reference_text": "Proverbs 22:14",
+      "context": "the way of transgressors is hard",
+      "is_implicit": true,
+      "video_id": "XgYaxEOoLJE",
+      "start_time": 1464.02001953125,
+      "end_time": 1525.02001953125,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
+      "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1464"
     }
   ]
 }

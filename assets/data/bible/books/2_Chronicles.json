@@ -1,6 +1,6 @@
 {
   "book": "2_Chronicles",
-  "total_references": 225,
+  "total_references": 226,
   "chapters": {
     "16": [
       {
@@ -683,6 +683,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Arise Therefore, And Be Doing\" I Chronicles 22:1-19",
         "url": "https://www.youtube.com/watch?v=987NUYE7IME&t=1964"
+      },
+      {
+        "book": "2 Chronicles",
+        "chapter": 7,
+        "verse": 1,
+        "reference_text": "2 Chronicles 7",
+        "context": "if you were to read over in 2 Corinthians, Chronicles, chapter seven, you will read how that the glory of the Lord filled the temple",
+        "is_implicit": true,
+        "video_id": "xXZDyGXVANM",
+        "start_time": 496.3800048828125,
+        "end_time": 556.5800170898438,
+        "point_summary": "Just as God's glory filled the tabernacle in Exodus 40, so the glory of the Lord filled Solomon's completed temple, establishing a pattern of God's manifest presence blessing obedient, God-honoring work.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+        "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=496"
       },
       {
         "book": "2 Chronicles",
@@ -6799,6 +6814,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"The Biblical Response To Worldliness - Part 1\" James 4:6-10",
       "url": "https://www.youtube.com/watch?v=pguzDbTJCFM&t=1312"
+    },
+    {
+      "book": "2 Chronicles",
+      "chapter": 7,
+      "verse": 1,
+      "reference_text": "2 Chronicles 7",
+      "context": "if you were to read over in 2 Corinthians, Chronicles, chapter seven, you will read how that the glory of the Lord filled the temple",
+      "is_implicit": true,
+      "video_id": "xXZDyGXVANM",
+      "start_time": 496.3800048828125,
+      "end_time": 556.5800170898438,
+      "point_summary": "Just as God's glory filled the tabernacle in Exodus 40, so the glory of the Lord filled Solomon's completed temple, establishing a pattern of God's manifest presence blessing obedient, God-honoring work.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
+      "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=496"
     }
   ]
 }
