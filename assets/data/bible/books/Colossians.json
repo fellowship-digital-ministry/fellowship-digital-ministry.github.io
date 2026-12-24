@@ -1,6 +1,6 @@
 {
   "book": "Colossians",
-  "total_references": 700,
+  "total_references": 701,
   "chapters": {
     "3": [
       {
@@ -2297,6 +2297,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Peace Of God\"  John 14:27",
         "url": "https://www.youtube.com/watch?v=BVKCM6yyZSM&t=3028"
+      },
+      {
+        "book": "Colossians",
+        "chapter": 3,
+        "verse": 15,
+        "reference_text": "Colossians 3:15",
+        "context": "Paul says it this way in Colossians, that we're to let, allow the peace of God to rule in our hearts",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 399.0,
+        "end_time": 470.8599853515625,
+        "point_summary": "The peace of God ruling in the heart, drawn from Colossians 3:15, is presented as one of the experiential blessings flowing from Emmanuel—God's presence with his people.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=399"
       },
       {
         "book": "Colossians",
@@ -21013,6 +21028,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
       "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=3459"
+    },
+    {
+      "book": "Colossians",
+      "chapter": 3,
+      "verse": 15,
+      "reference_text": "Colossians 3:15",
+      "context": "Paul says it this way in Colossians, that we're to let, allow the peace of God to rule in our hearts",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 399.0,
+      "end_time": 470.8599853515625,
+      "point_summary": "The peace of God ruling in the heart, drawn from Colossians 3:15, is presented as one of the experiential blessings flowing from Emmanuel—God's presence with his people.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=399"
     }
   ]
 }

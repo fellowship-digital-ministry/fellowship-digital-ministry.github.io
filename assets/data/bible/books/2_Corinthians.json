@@ -1,6 +1,6 @@
 {
   "book": "2_Corinthians",
-  "total_references": 1883,
+  "total_references": 1887,
   "chapters": {
     "4": [
       {
@@ -1461,6 +1461,36 @@
       {
         "book": "2 Corinthians",
         "chapter": 4,
+        "verse": 3,
+        "reference_text": "2 Corinthians 4:3",
+        "context": "if our gospel be hid, it is hid to them that are lost",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 2576.219970703125,
+        "end_time": 2663.1399841308594,
+        "point_summary": "The hiddenness of the gospel falls precisely on those who most need it — the lost — making the believer's responsibility to declare it urgent rather than optional.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
+      },
+      {
+        "book": "2 Corinthians",
+        "chapter": 4,
+        "verse": 3,
+        "reference_text": "2 Corinthians 4:3",
+        "context": "if our gospel be hid, it is hid to them that are lost",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2663.1399841308594,
+        "end_time": 2734.4199829101562,
+        "point_summary": "When the gospel is concealed from believers' witness, it remains hidden precisely to those who are lost and most need it.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
+      },
+      {
+        "book": "2 Corinthians",
+        "chapter": 4,
         "verse": 4,
         "reference_text": "2 Corinthians 4:4",
         "context": "the God of this world, that's a little g, God of this world, that's Satan, hath blinded the minds of them which believe not, lest the light of the glorious gospel should shine in unto them.",
@@ -2627,6 +2657,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Do I Have Blood On My Hands?\"  Acts 20:26-27",
         "url": "https://www.youtube.com/watch?v=3Ct-Lh8Rchw&t=1883"
+      },
+      {
+        "book": "2 Corinthians",
+        "chapter": 4,
+        "verse": 7,
+        "reference_text": "2 Corinthians 4:7",
+        "context": "we have this treasure in earthen vessels",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2576.219970703125,
+        "end_time": 2663.1399841308594,
+        "point_summary": "The treasure of the gospel housed in earthen vessels carries an urgent responsibility: if believers keep it hidden, it remains hidden precisely to those who are lost and most need it.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
+      },
+      {
+        "book": "2 Corinthians",
+        "chapter": 4,
+        "verse": 7,
+        "reference_text": "2 Corinthians 4:7",
+        "context": "We have this treasure in earthen vessels",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2663.1399841308594,
+        "end_time": 2734.4199829101562,
+        "point_summary": "The gospel of Jesus Christ is a treasure held in earthen vessels, and if it remains hidden among believers, it is hidden precisely from the lost who most need it.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
       },
       {
         "book": "2 Corinthians",
@@ -56523,6 +56583,66 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2329"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "verse": 3,
+      "reference_text": "2 Corinthians 4:3",
+      "context": "if our gospel be hid, it is hid to them that are lost",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 2576.219970703125,
+      "end_time": 2663.1399841308594,
+      "point_summary": "The hiddenness of the gospel falls precisely on those who most need it — the lost — making the believer's responsibility to declare it urgent rather than optional.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "verse": 7,
+      "reference_text": "2 Corinthians 4:7",
+      "context": "we have this treasure in earthen vessels",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2576.219970703125,
+      "end_time": 2663.1399841308594,
+      "point_summary": "The treasure of the gospel housed in earthen vessels carries an urgent responsibility: if believers keep it hidden, it remains hidden precisely to those who are lost and most need it.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "verse": 3,
+      "reference_text": "2 Corinthians 4:3",
+      "context": "if our gospel be hid, it is hid to them that are lost",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2663.1399841308594,
+      "end_time": 2734.4199829101562,
+      "point_summary": "When the gospel is concealed from believers' witness, it remains hidden precisely to those who are lost and most need it.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
+    },
+    {
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "verse": 7,
+      "reference_text": "2 Corinthians 4:7",
+      "context": "We have this treasure in earthen vessels",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2663.1399841308594,
+      "end_time": 2734.4199829101562,
+      "point_summary": "The gospel of Jesus Christ is a treasure held in earthen vessels, and if it remains hidden among believers, it is hidden precisely from the lost who most need it.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
     }
   ]
 }

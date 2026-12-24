@@ -1,6 +1,6 @@
 {
   "book": "Micah",
-  "total_references": 35,
+  "total_references": 36,
   "chapters": {
     "5": [
       {
@@ -122,6 +122,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Good Tidings Of Great Joy\"  Luke 2:8-20",
         "url": "https://www.youtube.com/watch?v=_-nwuxfV8gI&t=1094"
+      },
+      {
+        "book": "Micah",
+        "chapter": 5,
+        "verse": 2,
+        "reference_text": "Micah 5:2",
+        "context": "Micah makes it clear that it's in Bethlehem",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1929.5399780273438,
+        "end_time": 1998.699966430664,
+        "point_summary": "Micah 5:2 is cited as prophetic confirmation that Bethlehem was the foretold birthplace of Christ, illustrating the precise accuracy of messianic prophecy fulfilled in his coming.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1929"
       },
       {
         "book": "Micah",
@@ -1063,6 +1078,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "A Longing For Forgiveness",
       "url": "https://www.youtube.com/watch?v=fbc-2025-10-15mw-a-longing-for-forgiveness&t=1799"
+    },
+    {
+      "book": "Micah",
+      "chapter": 5,
+      "verse": 2,
+      "reference_text": "Micah 5:2",
+      "context": "Micah makes it clear that it's in Bethlehem",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1929.5399780273438,
+      "end_time": 1998.699966430664,
+      "point_summary": "Micah 5:2 is cited as prophetic confirmation that Bethlehem was the foretold birthplace of Christ, illustrating the precise accuracy of messianic prophecy fulfilled in his coming.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1929"
     }
   ]
 }

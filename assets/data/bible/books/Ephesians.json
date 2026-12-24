@@ -1,6 +1,6 @@
 {
   "book": "Ephesians",
-  "total_references": 1513,
+  "total_references": 1514,
   "chapters": {
     "2": [
       {
@@ -3962,6 +3962,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
         "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1276"
+      },
+      {
+        "book": "Ephesians",
+        "chapter": 2,
+        "verse": 8,
+        "reference_text": "Ephesians 2:8-9",
+        "context": "For by grace are you saved through faith and that not of yourselves, it is the gift of God, not of works, lest any man should boast.",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1598.8999938964844,
+        "end_time": 1672.1000061035156,
+        "point_summary": "Salvation is entirely grace alone through faith — not grace plus works — because Christ's \"It is finished\" was full payment, leaving nothing for humanity to contribute.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1598"
       },
       {
         "book": "Ephesians",
@@ -45409,6 +45424,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=2049"
+    },
+    {
+      "book": "Ephesians",
+      "chapter": 2,
+      "verse": 8,
+      "reference_text": "Ephesians 2:8-9",
+      "context": "For by grace are you saved through faith and that not of yourselves, it is the gift of God, not of works, lest any man should boast.",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1598.8999938964844,
+      "end_time": 1672.1000061035156,
+      "point_summary": "Salvation is entirely grace alone through faith — not grace plus works — because Christ's \"It is finished\" was full payment, leaving nothing for humanity to contribute.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1598"
     }
   ]
 }

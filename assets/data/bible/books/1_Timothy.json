@@ -1,6 +1,6 @@
 {
   "book": "1_Timothy",
-  "total_references": 606,
+  "total_references": 607,
   "chapters": {
     "2": [
       {
@@ -5796,6 +5796,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Humble Yourselves\"  James 4:10",
         "url": "https://www.youtube.com/watch?v=5WkuygO7LrM&t=1852"
+      },
+      {
+        "book": "1 Timothy",
+        "chapter": 1,
+        "verse": 15,
+        "reference_text": "1 Timothy 1:15",
+        "context": "1st Timothy 1 and verse 15, that this is a faithful saying and worthy of all acceptation, that Christ Jesus came into the world to save sinners",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2063.8599853515625,
+        "end_time": 2128.5799865722656,
+        "point_summary": "Christ Jesus came into the world to save sinners — cited as the stated purpose of the Incarnation, grounding the sermon's call to personal knowledge of the name above every name.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2063"
       },
       {
         "book": "1 Timothy",
@@ -18199,6 +18214,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=678"
+    },
+    {
+      "book": "1 Timothy",
+      "chapter": 1,
+      "verse": 15,
+      "reference_text": "1 Timothy 1:15",
+      "context": "1st Timothy 1 and verse 15, that this is a faithful saying and worthy of all acceptation, that Christ Jesus came into the world to save sinners",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2063.8599853515625,
+      "end_time": 2128.5799865722656,
+      "point_summary": "Christ Jesus came into the world to save sinners — cited as the stated purpose of the Incarnation, grounding the sermon's call to personal knowledge of the name above every name.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2063"
     }
   ]
 }

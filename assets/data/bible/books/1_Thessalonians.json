@@ -1,6 +1,6 @@
 {
   "book": "1_Thessalonians",
-  "total_references": 753,
+  "total_references": 754,
   "chapters": {
     "5": [
       {
@@ -10358,6 +10358,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"What Can The Righteous Do\"  Psalm 11:3",
         "url": "https://www.youtube.com/watch?v=KYuUFAMK1Vk&t=731"
+      },
+      {
+        "book": "1 Thessalonians",
+        "chapter": 4,
+        "verse": 17,
+        "reference_text": "1 Thessalonians 4:17",
+        "context": "he appears in the clouds and we meet him in the air to be ever with him, the rapture of the church",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1998.699966430664,
+        "end_time": 2063.8599853515625,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1998"
       },
       {
         "book": "1 Thessalonians",
@@ -22605,6 +22620,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1844"
+    },
+    {
+      "book": "1 Thessalonians",
+      "chapter": 4,
+      "verse": 17,
+      "reference_text": "1 Thessalonians 4:17",
+      "context": "he appears in the clouds and we meet him in the air to be ever with him, the rapture of the church",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1998.699966430664,
+      "end_time": 2063.8599853515625,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1998"
     }
   ]
 }

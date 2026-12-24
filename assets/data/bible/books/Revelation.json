@@ -1,6 +1,6 @@
 {
   "book": "Revelation",
-  "total_references": 1687,
+  "total_references": 1688,
   "chapters": {
     "3": [
       {
@@ -10075,6 +10075,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"In Wrath Remember Mercy\"  Revelation 7:1-17",
         "url": "https://www.youtube.com/watch?v=_8XP2rmYkx8&t=113"
+      },
+      {
+        "book": "Revelation",
+        "chapter": 1,
+        "verse": 0,
+        "reference_text": "Revelation 1",
+        "context": "Begin to read Revelation chapter 1 and you see how Jesus is making that declaration, I am Alpha and Omega",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 792.5599975585938,
+        "end_time": 863.5599975585938,
+        "point_summary": "Christ's self-declaration as Alpha and Omega in Revelation 1 is cited as scriptural confirmation of His eternality—that He has no beginning and no ending.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=792"
       },
       {
         "book": "Revelation",
@@ -50661,6 +50676,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
       "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2375"
+    },
+    {
+      "book": "Revelation",
+      "chapter": 1,
+      "verse": 0,
+      "reference_text": "Revelation 1",
+      "context": "Begin to read Revelation chapter 1 and you see how Jesus is making that declaration, I am Alpha and Omega",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 792.5599975585938,
+      "end_time": 863.5599975585938,
+      "point_summary": "Christ's self-declaration as Alpha and Omega in Revelation 1 is cited as scriptural confirmation of His eternality—that He has no beginning and no ending.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=792"
     }
   ]
 }

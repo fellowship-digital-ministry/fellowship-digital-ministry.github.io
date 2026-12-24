@@ -2,35 +2,35 @@
   "books": [
     {
       "book": "Genesis",
-      "count": 4542
+      "count": 4547
     },
     {
       "book": "John",
-      "count": 3046
+      "count": 3072
     },
     {
       "book": "Psalms",
-      "count": 2852
+      "count": 2853
     },
     {
       "book": "Acts",
-      "count": 2349
+      "count": 2353
     },
     {
       "book": "Hebrews",
-      "count": 2065
+      "count": 2066
     },
     {
       "book": "2_Corinthians",
-      "count": 1883
+      "count": 1887
     },
     {
       "book": "Romans",
-      "count": 1792
+      "count": 1798
     },
     {
       "book": "Revelation",
-      "count": 1687
+      "count": 1688
     },
     {
       "book": "1_Corinthians",
@@ -38,15 +38,15 @@
     },
     {
       "book": "Matthew",
-      "count": 1570
+      "count": 1585
     },
     {
       "book": "Ephesians",
-      "count": 1513
+      "count": 1514
     },
     {
       "book": "James",
-      "count": 1268
+      "count": 1270
     },
     {
       "book": "1_John",
@@ -57,32 +57,32 @@
       "count": 1026
     },
     {
+      "book": "1_Peter",
+      "count": 1004
+    },
+    {
       "book": "Exodus",
       "count": 1004
     },
     {
-      "book": "1_Peter",
-      "count": 1002
-    },
-    {
       "book": "Luke",
-      "count": 909
+      "count": 910
     },
     {
       "book": "Philippians",
-      "count": 793
+      "count": 809
     },
     {
       "book": "1_Thessalonians",
-      "count": 753
+      "count": 754
     },
     {
       "book": "Galatians",
-      "count": 718
+      "count": 723
     },
     {
       "book": "Colossians",
-      "count": 700
+      "count": 701
     },
     {
       "book": "Proverbs",
@@ -90,15 +90,15 @@
     },
     {
       "book": "1_Timothy",
-      "count": 606
+      "count": 607
+    },
+    {
+      "book": "Isaiah",
+      "count": 538
     },
     {
       "book": "Psalm",
       "count": 526
-    },
-    {
-      "book": "Isaiah",
-      "count": 524
     },
     {
       "book": "Mark",
@@ -110,7 +110,7 @@
     },
     {
       "book": "2_Peter",
-      "count": 428
+      "count": 430
     },
     {
       "book": "Deuteronomy",
@@ -134,7 +134,7 @@
     },
     {
       "book": "Daniel",
-      "count": 265
+      "count": 266
     },
     {
       "book": "Numbers",
@@ -218,7 +218,7 @@
     },
     {
       "book": "Micah",
-      "count": 35
+      "count": 36
     },
     {
       "book": "Esther",
@@ -270,5 +270,5 @@
     }
   ],
   "total_books": 67,
-  "total_references": 42782
+  "total_references": 42893
 }

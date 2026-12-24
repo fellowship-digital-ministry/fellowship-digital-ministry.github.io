@@ -1,6 +1,6 @@
 {
   "book": "Romans",
-  "total_references": 1792,
+  "total_references": 1798,
   "chapters": {
     "8": [
       {
@@ -3953,6 +3953,21 @@
       {
         "book": "Romans",
         "chapter": 1,
+        "verse": null,
+        "reference_text": "Romans 1",
+        "context": "in Romans chapter number one the Bible tells us that he was declared to be the Son of God with power according to the Spirit of holiness by the resurrection from the dead",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1789.5399780273438,
+        "end_time": 1862.5799713134766,
+        "point_summary": "The resurrection of Christ is cited from Romans 1 as the divine declaration that Jesus is the Son of God with power, confirming the completed work of salvation announced in \"It is finished.\"",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1789"
+      },
+      {
+        "book": "Romans",
+        "chapter": 1,
         "verse": 1,
         "reference_text": "Romans 1:1",
         "context": "Paul, a servant of Jesus Christ, called to be an apostle, notice what it says, separated unto the gospel of God",
@@ -6338,6 +6353,21 @@
       {
         "book": "Romans",
         "chapter": 1,
+        "verse": 16,
+        "reference_text": "Romans 1:16",
+        "context": "the gospel is the power of God unto salvation to everyone that believeth",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2663.1399841308594,
+        "end_time": 2734.4199829101562,
+        "point_summary": "The gospel as the power of God unto salvation obligates those who possess it to declare it openly, since hiding it leaves the lost without the one thing they most need.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
+      },
+      {
+        "book": "Romans",
+        "chapter": 1,
         "verse": 17,
         "reference_text": "Romans 1:17",
         "context": "the just shall live by faith",
@@ -7491,6 +7521,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Peace Of God\"  John 14:27",
         "url": "https://www.youtube.com/watch?v=BVKCM6yyZSM&t=930"
+      },
+      {
+        "book": "Romans",
+        "chapter": 5,
+        "verse": null,
+        "reference_text": "Romans 5",
+        "context": "God had made it clear that death in Romans chapter 5 is the result of sin",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 1111.5599975585938,
+        "end_time": 1199.5599975585938,
+        "point_summary": "Romans 5 is cited to establish that death entered humanity as the consequence of Adam's one transgression, grounding the need for the salvation that the name Jesus literally means.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1111"
       },
       {
         "book": "Romans",
@@ -14153,6 +14198,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
         "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1525"
+      },
+      {
+        "book": "Romans",
+        "chapter": 6,
+        "verse": 23,
+        "reference_text": "Romans 6:23",
+        "context": "the wage of sin is death, but the gift of God is eternal life through Jesus Christ our Lord",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2576.219970703125,
+        "end_time": 2663.1399841308594,
+        "point_summary": "Contrasted with the wage of sin (death), God's gift of eternal life through Jesus Christ is identified as the greatest gift anyone can receive or share.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
       }
     ],
     "3": [
@@ -21335,6 +21395,21 @@
       {
         "book": "Romans",
         "chapter": 10,
+        "verse": 13,
+        "reference_text": "Romans 10:13",
+        "context": "whosoever shall call upon the name of the Lord shall be saved",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1411.1199951171875,
+        "end_time": 1471.8399963378906,
+        "point_summary": "The universal scope of salvation — that \"whosoever shall call upon the name of the Lord shall be saved\" — grounds the sermon's point that Christ died for all humanity, Jew and Gentile alike.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1411"
+      },
+      {
+        "book": "Romans",
+        "chapter": 10,
         "verse": 14,
         "reference_text": "Romans 10:14",
         "context": "how then shall they call on him in whom they have not believed? And how shall they believe in him of whom they have not heard? And how shall they hear without a preacher?",
@@ -25689,6 +25764,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"They Were All Filled With The Holy Ghost\"  Acts 4:31",
         "url": "https://www.youtube.com/watch?v=zIV9O3o8Ckg&t=2283"
+      },
+      {
+        "book": "Romans",
+        "chapter": null,
+        "verse": null,
+        "reference_text": "Romans",
+        "context": "According to the book of Romans, there's only one way to make peace with God and that's through the Lord Jesus Christ",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 863.5599975585938,
+        "end_time": 928.5599975585938,
+        "point_summary": "Peace with God is possible only through the Lord Jesus Christ, as the sermon draws on Romans to establish the exclusive ground of reconciliation between sinful humanity and God.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=863"
       }
     ],
     "2": [
@@ -53799,6 +53889,96 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=3211"
+    },
+    {
+      "book": "Romans",
+      "chapter": null,
+      "verse": null,
+      "reference_text": "Romans",
+      "context": "According to the book of Romans, there's only one way to make peace with God and that's through the Lord Jesus Christ",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 863.5599975585938,
+      "end_time": 928.5599975585938,
+      "point_summary": "Peace with God is possible only through the Lord Jesus Christ, as the sermon draws on Romans to establish the exclusive ground of reconciliation between sinful humanity and God.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=863"
+    },
+    {
+      "book": "Romans",
+      "chapter": 5,
+      "verse": null,
+      "reference_text": "Romans 5",
+      "context": "God had made it clear that death in Romans chapter 5 is the result of sin",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 1111.5599975585938,
+      "end_time": 1199.5599975585938,
+      "point_summary": "Romans 5 is cited to establish that death entered humanity as the consequence of Adam's one transgression, grounding the need for the salvation that the name Jesus literally means.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1111"
+    },
+    {
+      "book": "Romans",
+      "chapter": 10,
+      "verse": 13,
+      "reference_text": "Romans 10:13",
+      "context": "whosoever shall call upon the name of the Lord shall be saved",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1411.1199951171875,
+      "end_time": 1471.8399963378906,
+      "point_summary": "The universal scope of salvation — that \"whosoever shall call upon the name of the Lord shall be saved\" — grounds the sermon's point that Christ died for all humanity, Jew and Gentile alike.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1411"
+    },
+    {
+      "book": "Romans",
+      "chapter": 1,
+      "verse": null,
+      "reference_text": "Romans 1",
+      "context": "in Romans chapter number one the Bible tells us that he was declared to be the Son of God with power according to the Spirit of holiness by the resurrection from the dead",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1789.5399780273438,
+      "end_time": 1862.5799713134766,
+      "point_summary": "The resurrection of Christ is cited from Romans 1 as the divine declaration that Jesus is the Son of God with power, confirming the completed work of salvation announced in \"It is finished.\"",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1789"
+    },
+    {
+      "book": "Romans",
+      "chapter": 6,
+      "verse": 23,
+      "reference_text": "Romans 6:23",
+      "context": "the wage of sin is death, but the gift of God is eternal life through Jesus Christ our Lord",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2576.219970703125,
+      "end_time": 2663.1399841308594,
+      "point_summary": "Contrasted with the wage of sin (death), God's gift of eternal life through Jesus Christ is identified as the greatest gift anyone can receive or share.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2576"
+    },
+    {
+      "book": "Romans",
+      "chapter": 1,
+      "verse": 16,
+      "reference_text": "Romans 1:16",
+      "context": "the gospel is the power of God unto salvation to everyone that believeth",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2663.1399841308594,
+      "end_time": 2734.4199829101562,
+      "point_summary": "The gospel as the power of God unto salvation obligates those who possess it to declare it openly, since hiding it leaves the lost without the one thing they most need.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
     }
   ]
 }

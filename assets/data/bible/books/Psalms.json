@@ -1,6 +1,6 @@
 {
   "book": "Psalms",
-  "total_references": 2852,
+  "total_references": 2853,
   "chapters": {
     "90": [
       {
@@ -13282,6 +13282,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"I Will Rejoice\"  Habakkuk 3:17-19",
         "url": "https://www.youtube.com/watch?v=ks6EAPRsuLA&t=2017"
+      },
+      {
+        "book": "Psalms",
+        "chapter": 23,
+        "verse": 4,
+        "reference_text": "Psalms 23:4",
+        "context": "yea, though I walk through the valley of the shadow of death, I will fear no evil, why, for thou art with me",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 331.8399963378906,
+        "end_time": 399.0,
+        "point_summary": "David's declaration of fearlessness in the valley of death illustrates the comfort that flows from Emmanuel—God's presence with his people—as the fulfillment of that name's promise.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
       },
       {
         "book": "Psalms",
@@ -85797,6 +85812,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=3211"
+    },
+    {
+      "book": "Psalms",
+      "chapter": 23,
+      "verse": 4,
+      "reference_text": "Psalms 23:4",
+      "context": "yea, though I walk through the valley of the shadow of death, I will fear no evil, why, for thou art with me",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 331.8399963378906,
+      "end_time": 399.0,
+      "point_summary": "David's declaration of fearlessness in the valley of death illustrates the comfort that flows from Emmanuel—God's presence with his people—as the fulfillment of that name's promise.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "book": "Hebrews",
-  "total_references": 2065,
+  "total_references": 2066,
   "chapters": {
     "12": [
       {
@@ -8813,6 +8813,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Stand Up And Bless The Lord Your God - Part Two\"  Nehemiah 9:16-31",
         "url": "https://www.youtube.com/watch?v=oeznXQiYYoo&t=2559"
+      },
+      {
+        "book": "Hebrews",
+        "chapter": 13,
+        "verse": 5,
+        "reference_text": "Hebrews 13:5",
+        "context": "he tells us in Hebrews chapter 13 that he will never leave us nor forsake us",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 331.8399963378906,
+        "end_time": 399.0,
+        "point_summary": "The name Emmanuel — God with us — finds its ongoing, personal fulfillment in the promise of Hebrews 13:5 that God will never leave nor forsake his people, grounding present comfort in that truth.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
       },
       {
         "book": "Hebrews",
@@ -61981,6 +61996,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1464"
+    },
+    {
+      "book": "Hebrews",
+      "chapter": 13,
+      "verse": 5,
+      "reference_text": "Hebrews 13:5",
+      "context": "he tells us in Hebrews chapter 13 that he will never leave us nor forsake us",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 331.8399963378906,
+      "end_time": 399.0,
+      "point_summary": "The name Emmanuel — God with us — finds its ongoing, personal fulfillment in the promise of Hebrews 13:5 that God will never leave nor forsake his people, grounding present comfort in that truth.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "book": "James",
-  "total_references": 1268,
+  "total_references": 1270,
   "chapters": {
     "4": [
       {
@@ -7688,6 +7688,21 @@
       {
         "book": "James",
         "chapter": 1,
+        "verse": 5,
+        "reference_text": "James 1:5",
+        "context": "We understand the principle in James 1, in verse number 5, If any man lack wisdom, let him ask of God, who giveth to all men liberally, and abradeth not.",
+        "is_implicit": false,
+        "video_id": "loORqYDize0",
+        "start_time": 605.5599975585938,
+        "end_time": 669.5599975585938,
+        "point_summary": "Cited alongside Isaiah 9:6's title \"Counsellor,\" James 1:5 grounds the claim that God's name as Wonderful Counsellor means believers may freely ask Him for wisdom He gives liberally without rebuke.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=605"
+      },
+      {
+        "book": "James",
+        "chapter": 1,
         "verse": 6,
         "reference_text": "James 1:6",
         "context": "Notice verse number six, it says this, but let him ask how? In faith. Nothing wavering, for he that wavereth is like a wave of the sea driven with the wind and tossed",
@@ -12049,6 +12064,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
         "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=3288"
+      },
+      {
+        "book": "James",
+        "chapter": 1,
+        "verse": 22,
+        "reference_text": "James 1:22",
+        "context": "Help us to be doers of the Word and not hearers only",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2959.7799682617188,
+        "end_time": 3032.9999771118164,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2959"
       },
       {
         "book": "James",
@@ -38057,6 +38087,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=3288"
+    },
+    {
+      "book": "James",
+      "chapter": 1,
+      "verse": 5,
+      "reference_text": "James 1:5",
+      "context": "We understand the principle in James 1, in verse number 5, If any man lack wisdom, let him ask of God, who giveth to all men liberally, and abradeth not.",
+      "is_implicit": false,
+      "video_id": "loORqYDize0",
+      "start_time": 605.5599975585938,
+      "end_time": 669.5599975585938,
+      "point_summary": "Cited alongside Isaiah 9:6's title \"Counsellor,\" James 1:5 grounds the claim that God's name as Wonderful Counsellor means believers may freely ask Him for wisdom He gives liberally without rebuke.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=605"
+    },
+    {
+      "book": "James",
+      "chapter": 1,
+      "verse": 22,
+      "reference_text": "James 1:22",
+      "context": "Help us to be doers of the Word and not hearers only",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2959.7799682617188,
+      "end_time": 3032.9999771118164,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2959"
     }
   ]
 }

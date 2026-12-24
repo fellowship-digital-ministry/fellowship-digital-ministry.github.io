@@ -1,6 +1,6 @@
 {
   "book": "2_Peter",
-  "total_references": 428,
+  "total_references": 430,
   "chapters": {
     "3": [
       {
@@ -2762,6 +2762,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"A Little Maid Who Made A Big Difference\" II Kings 5:1-4",
         "url": "https://www.youtube.com/watch?v=Dhzx0Flx8mE&t=1660"
+      },
+      {
+        "book": "2 Peter",
+        "chapter": 3,
+        "verse": 9,
+        "reference_text": "2 Peter 3:9",
+        "context": "He's not willing that any should perish, but that all should come to repentance",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 1411.1199951171875,
+        "end_time": 1471.8399963378906,
+        "point_summary": "Brief mention; no exposition in this segment.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1411"
+      },
+      {
+        "book": "2 Peter",
+        "chapter": 3,
+        "verse": 9,
+        "reference_text": "2 Peter 3:9",
+        "context": "God is not willing that any should perish but that all should come to repentance",
+        "is_implicit": true,
+        "video_id": "loORqYDize0",
+        "start_time": 2128.5799865722656,
+        "end_time": 2188.499969482422,
+        "point_summary": "God's unwillingness that any should perish grounds the sermon's call to move beyond merely knowing the name Jesus to personally receiving the salvation that name signifies.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+        "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2128"
       },
       {
         "book": "2 Peter",
@@ -12851,6 +12881,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Stand Up And Bless The Lord Your God - Part Two\"  Nehemiah 9:16-31",
       "url": "https://www.youtube.com/watch?v=oeznXQiYYoo&t=1720"
+    },
+    {
+      "book": "2 Peter",
+      "chapter": 3,
+      "verse": 9,
+      "reference_text": "2 Peter 3:9",
+      "context": "He's not willing that any should perish, but that all should come to repentance",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 1411.1199951171875,
+      "end_time": 1471.8399963378906,
+      "point_summary": "Brief mention; no exposition in this segment.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1411"
+    },
+    {
+      "book": "2 Peter",
+      "chapter": 3,
+      "verse": 9,
+      "reference_text": "2 Peter 3:9",
+      "context": "God is not willing that any should perish but that all should come to repentance",
+      "is_implicit": true,
+      "video_id": "loORqYDize0",
+      "start_time": 2128.5799865722656,
+      "end_time": 2188.499969482422,
+      "point_summary": "God's unwillingness that any should perish grounds the sermon's call to move beyond merely knowing the name Jesus to personally receiving the salvation that name signifies.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
+      "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2128"
     }
   ]
 }
