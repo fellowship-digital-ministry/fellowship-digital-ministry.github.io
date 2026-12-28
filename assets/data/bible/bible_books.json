@@ -6,11 +6,11 @@
     },
     {
       "book": "John",
-      "count": 3072
+      "count": 3073
     },
     {
       "book": "Psalms",
-      "count": 2853
+      "count": 2855
     },
     {
       "book": "Acts",
@@ -18,7 +18,7 @@
     },
     {
       "book": "Hebrews",
-      "count": 2066
+      "count": 2068
     },
     {
       "book": "2_Corinthians",
@@ -26,7 +26,7 @@
     },
     {
       "book": "Romans",
-      "count": 1798
+      "count": 1799
     },
     {
       "book": "Revelation",
@@ -46,7 +46,7 @@
     },
     {
       "book": "James",
-      "count": 1270
+      "count": 1278
     },
     {
       "book": "1_John",
@@ -58,7 +58,7 @@
     },
     {
       "book": "1_Peter",
-      "count": 1004
+      "count": 1005
     },
     {
       "book": "Exodus",
@@ -74,11 +74,11 @@
     },
     {
       "book": "1_Thessalonians",
-      "count": 754
+      "count": 755
     },
     {
       "book": "Galatians",
-      "count": 723
+      "count": 724
     },
     {
       "book": "Colossians",
@@ -86,7 +86,7 @@
     },
     {
       "book": "Proverbs",
-      "count": 634
+      "count": 636
     },
     {
       "book": "1_Timothy",
@@ -118,7 +118,7 @@
     },
     {
       "book": "1_Samuel",
-      "count": 398
+      "count": 400
     },
     {
       "book": "Jeremiah",
@@ -127,6 +127,10 @@
     {
       "book": "Joshua",
       "count": 339
+    },
+    {
+      "book": "1_Kings",
+      "count": 306
     },
     {
       "book": "Nehemiah",
@@ -141,10 +145,6 @@
       "count": 258
     },
     {
-      "book": "1_Kings",
-      "count": 241
-    },
-    {
       "book": "2_Chronicles",
       "count": 226
     },
@@ -154,7 +154,7 @@
     },
     {
       "book": "Ezekiel",
-      "count": 198
+      "count": 199
     },
     {
       "book": "2_Thessalonians",
@@ -270,5 +270,5 @@
     }
   ],
   "total_books": 67,
-  "total_references": 42893
+  "total_references": 42980
 }

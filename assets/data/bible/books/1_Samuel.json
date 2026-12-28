@@ -1,6 +1,6 @@
 {
   "book": "1_Samuel",
-  "total_references": 398,
+  "total_references": 400,
   "chapters": {
     "16": [
       {
@@ -1148,6 +1148,21 @@
       {
         "book": "1 Samuel",
         "chapter": 3,
+        "verse": 9,
+        "reference_text": "1 Samuel 3:9",
+        "context": "Speak Lord for thy servant heareth",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 752.02001953125,
+        "end_time": 821.6200256347656,
+        "point_summary": "Eli's counsel to Samuel—\"Speak, Lord, for thy servant heareth\"—is held up as a model heart-attitude of receptive submission that believers should bring to their daily reading of Scripture.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=752"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 3,
         "verse": 10,
         "reference_text": "First Samuel three in verse number ten",
         "context": "...Samuel obeys the instruction that Eli provided. And he said, speak for thy servant hereth, according to First Samuel three in verse number ten...",
@@ -1249,6 +1264,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"We Ought To Listen Up - Part 2\" Hebrews 2:1-4",
         "url": "https://www.youtube.com/watch?v=qBNqkK_OxzA&t=926"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 3,
+        "verse": 10,
+        "reference_text": "1 Samuel 3:10",
+        "context": "speak Lord, for thy servant heareth",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 3106.359992980957,
+        "end_time": 3178.5799865722656,
+        "point_summary": "Hearing God's voice, as Samuel's response illustrates, carries the inherent intent to obey — true hearing is inseparable from doing.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=3106"
       },
       {
         "book": "1 Samuel",
@@ -11993,6 +12023,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"We Count Them Happy Which Endure\"  James 5:1-12",
       "url": "https://www.youtube.com/watch?v=7uR61YjDma4&t=859"
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 9,
+      "reference_text": "1 Samuel 3:9",
+      "context": "Speak Lord for thy servant heareth",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 752.02001953125,
+      "end_time": 821.6200256347656,
+      "point_summary": "Eli's counsel to Samuel—\"Speak, Lord, for thy servant heareth\"—is held up as a model heart-attitude of receptive submission that believers should bring to their daily reading of Scripture.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=752"
+    },
+    {
+      "book": "1 Samuel",
+      "chapter": 3,
+      "verse": 10,
+      "reference_text": "1 Samuel 3:10",
+      "context": "speak Lord, for thy servant heareth",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 3106.359992980957,
+      "end_time": 3178.5799865722656,
+      "point_summary": "Hearing God's voice, as Samuel's response illustrates, carries the inherent intent to obey — true hearing is inseparable from doing.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=3106"
     }
   ]
 }

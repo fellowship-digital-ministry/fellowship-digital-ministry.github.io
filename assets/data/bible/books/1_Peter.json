@@ -1,6 +1,6 @@
 {
   "book": "1_Peter",
-  "total_references": 1004,
+  "total_references": 1005,
   "chapters": {
     "1": [
       {
@@ -8406,6 +8406,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Biblical Response To Worldliness - Part 1\" James 4:6-10",
         "url": "https://www.youtube.com/watch?v=pguzDbTJCFM&t=127"
+      },
+      {
+        "book": "1 Peter",
+        "chapter": 5,
+        "verse": 0,
+        "reference_text": "1 Peter 5",
+        "context": "as Peter would say in 1 Peter chapter number 5, to feed the flock of God",
+        "is_implicit": false,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 821.6200256347656,
+        "end_time": 881.9200134277344,
+        "point_summary": "Pastoral preaching is a God-ordained means of hearing His voice, as the shepherd's mandate to feed the flock (1 Peter 5) ensures congregants hear God speaking, not merely the preacher.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=821"
       },
       {
         "book": "1 Peter",
@@ -30135,6 +30150,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=732"
+    },
+    {
+      "book": "1 Peter",
+      "chapter": 5,
+      "verse": 0,
+      "reference_text": "1 Peter 5",
+      "context": "as Peter would say in 1 Peter chapter number 5, to feed the flock of God",
+      "is_implicit": false,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 821.6200256347656,
+      "end_time": 881.9200134277344,
+      "point_summary": "Pastoral preaching is a God-ordained means of hearing His voice, as the shepherd's mandate to feed the flock (1 Peter 5) ensures congregants hear God speaking, not merely the preacher.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=821"
     }
   ]
 }

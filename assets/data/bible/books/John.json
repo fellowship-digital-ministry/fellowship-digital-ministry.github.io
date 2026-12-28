@@ -1,6 +1,6 @@
 {
   "book": "John",
-  "total_references": 3072,
+  "total_references": 3073,
   "chapters": {
     "14": [
       {
@@ -25184,6 +25184,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Humble Yourselves\"  James 4:10",
         "url": "https://www.youtube.com/watch?v=5WkuygO7LrM&t=2791"
+      },
+      {
+        "book": "John",
+        "chapter": 15,
+        "verse": 5,
+        "reference_text": "John 15:5",
+        "context": "without me, ye can do nothing",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 361.260009765625,
+        "end_time": 430.8999938964844,
+        "point_summary": "Elijah's declaration that he is God's servant grounds the citation of John 15:5 — \"without me ye can do nothing\" — as the corrective to human pride and self-sufficiency.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=361"
       },
       {
         "book": "John",
@@ -92207,6 +92222,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2817"
+    },
+    {
+      "book": "John",
+      "chapter": 15,
+      "verse": 5,
+      "reference_text": "John 15:5",
+      "context": "without me, ye can do nothing",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 361.260009765625,
+      "end_time": 430.8999938964844,
+      "point_summary": "Elijah's declaration that he is God's servant grounds the citation of John 15:5 — \"without me ye can do nothing\" — as the corrective to human pride and self-sufficiency.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=361"
     }
   ]
 }

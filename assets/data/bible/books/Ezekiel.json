@@ -1,6 +1,6 @@
 {
   "book": "Ezekiel",
-  "total_references": 198,
+  "total_references": 199,
   "chapters": {
     "33": [
       {
@@ -1060,6 +1060,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"God Hath Not Given Us The Spirit Of Fear\"  II Timothy 1:7",
         "url": "https://www.youtube.com/watch?v=fLU-33BSzYo&t=1440"
+      },
+      {
+        "book": "Ezekiel",
+        "chapter": null,
+        "verse": null,
+        "reference_text": "Ezekiel",
+        "context": "We're talking about Ezekiel. And I said to Mark, I said this, I said, you know what? God told Ezekiel where to go. And when Ezekiel went there, God spoke to him.",
+        "is_implicit": false,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 1085.0000305175781,
+        "end_time": 1146.3200073242188,
+        "point_summary": "Obedience to God's spoken direction—going where He said to go—was the precondition for Ezekiel hearing God speak, illustrating that heeding God's voice requires first being where God told you to be.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1085"
       }
     ],
     "18": [
@@ -5979,6 +5994,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"God Hath Not Given Us The Spirit Of Fear\"  II Timothy 1:7",
       "url": "https://www.youtube.com/watch?v=fLU-33BSzYo&t=1440"
+    },
+    {
+      "book": "Ezekiel",
+      "chapter": null,
+      "verse": null,
+      "reference_text": "Ezekiel",
+      "context": "We're talking about Ezekiel. And I said to Mark, I said this, I said, you know what? God told Ezekiel where to go. And when Ezekiel went there, God spoke to him.",
+      "is_implicit": false,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 1085.0000305175781,
+      "end_time": 1146.3200073242188,
+      "point_summary": "Obedience to God's spoken direction—going where He said to go—was the precondition for Ezekiel hearing God speak, illustrating that heeding God's voice requires first being where God told you to be.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1085"
     }
   ]
 }

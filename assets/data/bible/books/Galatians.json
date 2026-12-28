@@ -1,6 +1,6 @@
 {
   "book": "Galatians",
-  "total_references": 723,
+  "total_references": 724,
   "chapters": {
     "2": [
       {
@@ -1052,6 +1052,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"The Glory OF The Lord Filled The Tabernacle\"  Exodus 40:1-38",
         "url": "https://www.youtube.com/watch?v=xXZDyGXVANM&t=2125"
+      },
+      {
+        "book": "Galatians",
+        "chapter": 2,
+        "verse": 20,
+        "reference_text": "Galatians 2:20",
+        "context": "I am crucified with Christ",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 685.3000183105469,
+        "end_time": 752.02001953125,
+        "point_summary": "Paul's greatness in ministry is traced not to personal gifting but to self-crucifixion—being a humble servant willing to be used by God, as Elijah likewise was.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=685"
       },
       {
         "book": "Galatians",
@@ -21707,6 +21722,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2063"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 2,
+      "verse": 20,
+      "reference_text": "Galatians 2:20",
+      "context": "I am crucified with Christ",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 685.3000183105469,
+      "end_time": 752.02001953125,
+      "point_summary": "Paul's greatness in ministry is traced not to personal gifting but to self-crucifixion—being a humble servant willing to be used by God, as Elijah likewise was.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=685"
     }
   ]
 }

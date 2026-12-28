@@ -1,6 +1,6 @@
 {
   "book": "Proverbs",
-  "total_references": 634,
+  "total_references": 636,
   "chapters": {
     "3": [
       {
@@ -587,6 +587,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"What Can The Righteous Do\"  Psalm 11:3",
         "url": "https://www.youtube.com/watch?v=KYuUFAMK1Vk&t=64"
+      },
+      {
+        "book": "Proverbs",
+        "chapter": 3,
+        "verse": 5,
+        "reference_text": "Proverbs 3:5",
+        "context": "am I going to lean on my own understanding",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 2004.9000091552734,
+        "end_time": 2066.3800048828125,
+        "point_summary": "Obedience to God's word, even in uncomfortable circumstances, demands trusting His command rather than reasoning one's way into excusing disobedience.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=2004"
       },
       {
         "book": "Proverbs",
@@ -2005,6 +2020,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"We Ought To Listen Up - Part 1\" Hebrews 2:1-4",
         "url": "https://www.youtube.com/watch?v=x_cP5nnwVQU&t=1301"
+      },
+      {
+        "book": "Proverbs",
+        "chapter": 29,
+        "verse": 18,
+        "reference_text": "Proverbs 29:18",
+        "context": "where there's no vision that people perish",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 3041.7199897766113,
+        "end_time": 3106.359992980957,
+        "point_summary": "Where there is no vision (Proverbs 29:18) means not the absence of institutional planning but the absence of divine revelation, and the sermon corrects popular misuse of the verse to make this point.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=3041"
       }
     ],
     "14": [
@@ -19081,6 +19111,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
       "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=1464"
+    },
+    {
+      "book": "Proverbs",
+      "chapter": 3,
+      "verse": 5,
+      "reference_text": "Proverbs 3:5",
+      "context": "am I going to lean on my own understanding",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 2004.9000091552734,
+      "end_time": 2066.3800048828125,
+      "point_summary": "Obedience to God's word, even in uncomfortable circumstances, demands trusting His command rather than reasoning one's way into excusing disobedience.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=2004"
+    },
+    {
+      "book": "Proverbs",
+      "chapter": 29,
+      "verse": 18,
+      "reference_text": "Proverbs 29:18",
+      "context": "where there's no vision that people perish",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 3041.7199897766113,
+      "end_time": 3106.359992980957,
+      "point_summary": "Where there is no vision (Proverbs 29:18) means not the absence of institutional planning but the absence of divine revelation, and the sermon corrects popular misuse of the verse to make this point.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=3041"
     }
   ]
 }

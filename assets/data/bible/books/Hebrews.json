@@ -1,6 +1,6 @@
 {
   "book": "Hebrews",
-  "total_references": 2066,
+  "total_references": 2068,
   "chapters": {
     "12": [
       {
@@ -27455,6 +27455,36 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "Five Tips For A Successful Year",
         "url": "https://www.youtube.com/watch?v=fbc-2025-12-28pm-five-tips-for-a-successful-year&t=2212"
+      },
+      {
+        "book": "Hebrews",
+        "chapter": 10,
+        "verse": 25,
+        "reference_text": "Hebrews 10:25",
+        "context": "not forsaking the assembling of ourselves together as the manner of some is, but exhorting one another in so much the more as you see the day approaching",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 1146.3200073242188,
+        "end_time": 1200.0400390625,
+        "point_summary": "Faithful assembly becomes more urgent, not less, as the day of Christ's return approaches—making the cancellation of church services a direct contradiction of Scripture's own escalating command.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1146"
+      },
+      {
+        "book": "Hebrews",
+        "chapter": 10,
+        "verse": 25,
+        "reference_text": "Hebrews 10:25",
+        "context": "and so much the more as you see the day approaching",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 1200.0400390625,
+        "end_time": 1259.1200408935547,
+        "point_summary": "Faithful assembly is presented as the necessary condition for hearing God's Word, with Hebrews 10:25's command to gather becoming more urgent, not less, as the day of Christ's return approaches.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1200"
       },
       {
         "book": "Hebrews",
@@ -62011,6 +62041,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
+    },
+    {
+      "book": "Hebrews",
+      "chapter": 10,
+      "verse": 25,
+      "reference_text": "Hebrews 10:25",
+      "context": "not forsaking the assembling of ourselves together as the manner of some is, but exhorting one another in so much the more as you see the day approaching",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 1146.3200073242188,
+      "end_time": 1200.0400390625,
+      "point_summary": "Faithful assembly becomes more urgent, not less, as the day of Christ's return approaches—making the cancellation of church services a direct contradiction of Scripture's own escalating command.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1146"
+    },
+    {
+      "book": "Hebrews",
+      "chapter": 10,
+      "verse": 25,
+      "reference_text": "Hebrews 10:25",
+      "context": "and so much the more as you see the day approaching",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 1200.0400390625,
+      "end_time": 1259.1200408935547,
+      "point_summary": "Faithful assembly is presented as the necessary condition for hearing God's Word, with Hebrews 10:25's command to gather becoming more urgent, not less, as the day of Christ's return approaches.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1200"
     }
   ]
 }

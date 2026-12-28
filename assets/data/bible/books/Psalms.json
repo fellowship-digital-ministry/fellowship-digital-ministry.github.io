@@ -1,6 +1,6 @@
 {
   "book": "Psalms",
-  "total_references": 2853,
+  "total_references": 2855,
   "chapters": {
     "90": [
       {
@@ -4919,6 +4919,21 @@
       {
         "book": "Psalms",
         "chapter": 119,
+        "verse": 18,
+        "reference_text": "Psalms 119:18",
+        "context": "open thou mine eyes that I may behold wondrous things out of thy word",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 752.02001953125,
+        "end_time": 821.6200256347656,
+        "point_summary": "Psalm 119:18 is cited as a model prayer for daily devotions, expressing the heart attitude of dependence on God to illuminate His Word as one learns to hear His voice.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=752"
+      },
+      {
+        "book": "Psalms",
+        "chapter": 119,
         "verse": 23,
         "reference_text": "Psalm 119:23",
         "context": "He says in verse 23, princes also did sit and speak against me, but thy servant did meditate in thy statutes.",
@@ -6880,6 +6895,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"I Have Chosen The Way Of Truth\"  II John 1:1-13",
         "url": "https://www.youtube.com/watch?v=o1Jy7FCh5qo&t=0"
+      },
+      {
+        "book": "Psalms",
+        "chapter": 119,
+        "verse": 130,
+        "reference_text": "Psalms 119:130",
+        "context": "the Bible says the entrance of thy words giveth light",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 118.16000366210938,
+        "end_time": 177.17999267578125,
+        "point_summary": "Psalms 119:130's phrase \"the entrance of thy words giveth light\" is invoked to celebrate Bibles reaching a Waro-language tribe in Guyana, grounding the missionary effort in Scripture's transforming power.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=118"
       },
       {
         "book": "Psalms",
@@ -85827,6 +85857,36 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=331"
+    },
+    {
+      "book": "Psalms",
+      "chapter": 119,
+      "verse": 130,
+      "reference_text": "Psalms 119:130",
+      "context": "the Bible says the entrance of thy words giveth light",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 118.16000366210938,
+      "end_time": 177.17999267578125,
+      "point_summary": "Psalms 119:130's phrase \"the entrance of thy words giveth light\" is invoked to celebrate Bibles reaching a Waro-language tribe in Guyana, grounding the missionary effort in Scripture's transforming power.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=118"
+    },
+    {
+      "book": "Psalms",
+      "chapter": 119,
+      "verse": 18,
+      "reference_text": "Psalms 119:18",
+      "context": "open thou mine eyes that I may behold wondrous things out of thy word",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 752.02001953125,
+      "end_time": 821.6200256347656,
+      "point_summary": "Psalm 119:18 is cited as a model prayer for daily devotions, expressing the heart attitude of dependence on God to illuminate His Word as one learns to hear His voice.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=752"
     }
   ]
 }

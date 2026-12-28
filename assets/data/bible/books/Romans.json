@@ -1,6 +1,6 @@
 {
   "book": "Romans",
-  "total_references": 1798,
+  "total_references": 1799,
   "chapters": {
     "8": [
       {
@@ -22756,6 +22756,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "\"Fervent Prayer\"  James 5:13-20",
         "url": "https://www.youtube.com/watch?v=XgYaxEOoLJE&t=3211"
+      },
+      {
+        "book": "Romans",
+        "chapter": 10,
+        "verse": 17,
+        "reference_text": "Romans 10:17",
+        "context": "faith cometh by hearing, and hearing by the Word of God",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 1818.7400093078613,
+        "end_time": 1882.5000076293945,
+        "point_summary": "Faith grows through hearing God's Word, as Elijah's progressive obedience—from Cherith to Zarephath to confronting Ahab—illustrates the pattern that hearing precedes and produces heeding.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1818"
       }
     ],
     "4": [
@@ -53979,6 +53994,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=2663"
+    },
+    {
+      "book": "Romans",
+      "chapter": 10,
+      "verse": 17,
+      "reference_text": "Romans 10:17",
+      "context": "faith cometh by hearing, and hearing by the Word of God",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 1818.7400093078613,
+      "end_time": 1882.5000076293945,
+      "point_summary": "Faith grows through hearing God's Word, as Elijah's progressive obedience—from Cherith to Zarephath to confronting Ahab—illustrates the pattern that hearing precedes and produces heeding.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1818"
     }
   ]
 }

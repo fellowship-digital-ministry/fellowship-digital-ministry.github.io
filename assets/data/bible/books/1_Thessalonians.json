@@ -1,6 +1,6 @@
 {
   "book": "1_Thessalonians",
-  "total_references": 754,
+  "total_references": 755,
   "chapters": {
     "5": [
       {
@@ -4819,6 +4819,21 @@
         "point_summary_model": "anthropic/claude-sonnet-4.6",
         "sermon_title": "Why Have A Missions Conference",
         "url": "https://www.youtube.com/watch?v=fbc-2025-06-04mw-why-have-a-missions-conference&t=1380"
+      },
+      {
+        "book": "1 Thessalonians",
+        "chapter": 1,
+        "verse": 3,
+        "reference_text": "1 Thessalonians 1:3",
+        "context": "their faith groweth exceedingly",
+        "is_implicit": true,
+        "video_id": "UyvA_OTxW8o",
+        "start_time": 1818.7400093078613,
+        "end_time": 1882.5000076293945,
+        "point_summary": "Faith that grows exceedingly, as seen in the Thessalonian church, is the pattern God was producing in Elijah through successive, escalating acts of obedience to His word.",
+        "point_summary_model": "anthropic/claude-sonnet-4.6",
+        "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+        "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1818"
       },
       {
         "book": "1 Thessalonians",
@@ -22635,6 +22650,21 @@
       "point_summary_model": "anthropic/claude-sonnet-4.6",
       "sermon_title": "\"A Name Which Is Above Every Name\"  Philippians2:9",
       "url": "https://www.youtube.com/watch?v=loORqYDize0&t=1998"
+    },
+    {
+      "book": "1 Thessalonians",
+      "chapter": 1,
+      "verse": 3,
+      "reference_text": "1 Thessalonians 1:3",
+      "context": "their faith groweth exceedingly",
+      "is_implicit": true,
+      "video_id": "UyvA_OTxW8o",
+      "start_time": 1818.7400093078613,
+      "end_time": 1882.5000076293945,
+      "point_summary": "Faith that grows exceedingly, as seen in the Thessalonian church, is the pattern God was producing in Elijah through successive, escalating acts of obedience to His word.",
+      "point_summary_model": "anthropic/claude-sonnet-4.6",
+      "sermon_title": "\"I Have Done All These Things At Thy Word\"  I Kings 17-19",
+      "url": "https://www.youtube.com/watch?v=UyvA_OTxW8o&t=1818"
     }
   ]
 }
