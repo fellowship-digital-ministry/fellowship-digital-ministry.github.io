@@ -2783,9 +2783,10 @@ function printMessagePair(botMessageEl) {
  * and the streaming flow (handleSubmit). Don't change one without the
  * other unless you're intentionally changing the source-card behavior.
  */
-function populateSourcesPanelAndAddToggle(messageContent, sources) {
-  if (!sources || !sources.length || !elements.sourcesPanelContent) return;
-  try {
+// The page has one sources panel, shared by every answer. It is filled when
+// a "Show sources" button is pressed, with that answer's own sources, so an
+// earlier answer never shows a later answer's sources.
+function fillSourcesPanel(sources) {
     elements.sourcesPanelContent.innerHTML = '';
 
     const sourcesTitle = document.createElement('h3');
@@ -2803,7 +2804,11 @@ function populateSourcesPanelAndAddToggle(messageContent, sources) {
         sourceElement.style.animationDelay = '';
       }, 500 + (index * 50));
     });
+}
 
+function populateSourcesPanelAndAddToggle(messageContent, sources) {
+  if (!sources || !sources.length || !elements.sourcesPanelContent) return;
+  try {
     const sourcesToggle = document.createElement('button');
     sourcesToggle.className = 'claude-sources-toggle';
     sourcesToggle.innerHTML = '<span class="claude-sources-toggle-icon">⬆</span> ' + translate('show-sources');
@@ -2812,6 +2817,13 @@ function populateSourcesPanelAndAddToggle(messageContent, sources) {
     sourcesToggle.setAttribute('aria-controls', 'sourcesPanel');
 
     sourcesToggle.addEventListener('click', function () {
+      fillSourcesPanel(sources);
+      document.querySelectorAll('.claude-sources-toggle').forEach((other) => {
+        if (other !== this) {
+          other.setAttribute('data-active', 'false');
+          other.setAttribute('aria-expanded', 'false');
+        }
+      });
       toggleSourcesPanel(true);
       this.setAttribute('data-active', 'true');
       this.setAttribute('aria-expanded', 'true');
