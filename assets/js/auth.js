@@ -91,8 +91,15 @@
       '<label class="gate-show"><input type="checkbox"> Show password</label>' +
       '<p class="gate-message" role="alert"></p>' +
       '<button type="submit">Sign in</button>' +
-      '<a href="/">Back to the home page</a>' +
+      '<p class="gate-help" hidden><strong>Need the password?</strong> We would love to hear from you. ' +
+      '<a target="_blank" rel="noopener">Contact the church</a> and include your name.</p>' +
+      '<a class="gate-home" href="/">Back to the home page</a>' +
       '</form>';
+    var contact = contactUrl();
+    if (contact) {
+      gate.querySelector('.gate-help a').href = contact;
+      gate.querySelector('.gate-help').hidden = false;
+    }
     var page = document.querySelector('.main-container');
     if (page) page.inert = true;
     document.body.appendChild(gate);
@@ -141,6 +148,19 @@
       });
     });
   }
+
+  function contactUrl() {
+    var tag = document.querySelector('meta[name="contact-url"]');
+    return tag ? tag.content.trim() : '';
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    var contact = contactUrl();
+    if (!contact) return;
+    document.querySelectorAll('.site-contact').forEach(function (line) {
+      line.querySelector('a').href = contact;
+      line.hidden = false;
+    });
+  });
 
   // Forget the pass and everything this site kept on the device.
   window.siteSignOut = function () {

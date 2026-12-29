@@ -13,6 +13,9 @@ markdown: kramdown
 api_url: "https://sermon-search-api-8fok.onrender.com"
 church_website: "https://fbcministries.net/"
 
+# Shown on the sign-in page and the transcript pages. Leave empty to hide both.
+contact_url: "https://fbcministries.net/contact"
+
 # NOTE: not read by anything. CORS is configured on the API server
 # (sermon-library/api/app.py), not by this static site.
 cors_enabled: true

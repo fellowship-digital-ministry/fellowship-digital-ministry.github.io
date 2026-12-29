@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/mobile-sources.css' | relative_url }}?v={{ cache_bust }}">
   <link rel="stylesheet" href="{{ '/assets/css/auth.css' | relative_url }}?v={{ cache_bust }}">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="contact-url" content="{{ site.contact_url }}">
   <!-- Must run before any script that loads sermon data. -->
   <script src="{{ '/assets/js/auth.js' | relative_url }}?v={{ cache_bust }}"></script>
   {% if page.custom_class == 'search-page' %}
