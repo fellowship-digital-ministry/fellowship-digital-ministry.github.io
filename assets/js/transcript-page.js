@@ -8,12 +8,6 @@
   'use strict';
 
   var API_BASE = 'https://sermon-search-api-8fok.onrender.com';
-  // Static catalog (built by sermon-library/tools/build_sermon_catalog.py).
-  // We read the generated study notes for this sermon from here so the card
-  // works without an API call. At full scale, if the catalog grows large, move
-  // notes into the /transcript API response or per-sermon files, this lookup
-  // is keyed by video_id, so that swap is localized to loadNotes().
-  var CATALOG_URL = '/assets/data/sermons_catalog.json';
 
   var els = {};
   function $(id) { return document.getElementById(id); }
@@ -94,6 +88,7 @@
     var audioEl = null;
     if (isWeb) {
       if (audioUrl) {
+        els.watch.hidden = false;
         els.watch.textContent = '▶ Listen (church audio)';
         els.watch.href = audioUrl;
         els.watch.removeAttribute('target');
@@ -107,6 +102,7 @@
         els.watch.hidden = true; // no video and no audio url: don't show a broken link
       }
     } else {
+      els.watch.hidden = false;
       els.watch.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId) +
         '&t=' + Math.floor(focusSec || 0);
     }
@@ -222,14 +218,11 @@
     if (window.linkifyBibleReferences) window.linkifyBibleReferences(els.notes);
   }
 
-  // Fetch this sermon's catalog entry once: it carries both the Overview notes
+  // Fetch only this sermon's entry (not the whole library's): it carries both the Overview notes
   // and the section headers the transcript render needs.
   function fetchEntry(videoId) {
-    return fetch(CATALOG_URL)
-      .then(function (r) { return r.ok ? r.json() : []; })
-      .then(function (catalog) {
-        return (catalog || []).find(function (e) { return e.video_id === videoId; }) || null;
-      })
+    return fetch(API_BASE + '/data/sermon/' + encodeURIComponent(videoId))
+      .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; });
   }
 

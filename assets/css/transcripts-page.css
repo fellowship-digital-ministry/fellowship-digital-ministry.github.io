@@ -184,3 +184,19 @@
   .sx-totop,
   .sx-totop.is-visible { transform: none; }
 }
+
+/* The list is drawn 100 rows at a time. */
+.sx-more {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid var(--primary-color, #641c14);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--primary-color, #641c14);
+  font: inherit;
+  cursor: pointer;
+}
+.sx-more[hidden] { display: none; }
+.sx-more:hover,
+.sx-more:focus-visible { background: var(--primary-color, #641c14); color: #fff; }
