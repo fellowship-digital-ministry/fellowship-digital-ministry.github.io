@@ -101,7 +101,7 @@
         audioEl.className = 'tx-audio';
         audioEl.controls = true;
         audioEl.preload = 'none';
-        audioEl.src = audioUrl;
+        audioEl.src = audioUrl + (focusSec ? '#t=' + Math.floor(focusSec) : '');
         els.actions.appendChild(audioEl);
       } else {
         els.watch.hidden = true; // no video and no audio url: don't show a broken link
@@ -159,8 +159,9 @@
       var tsStart = Math.floor(p.start);
       var tsLabel = formatTimestamp(p.start);
       // Audio sermons: timestamp seeks the inline player. YouTube sermons: deep link.
-      var tsAnchor = isWeb
-        ? '<a class="tx-ts" href="#" data-seek="' + tsStart +
+      var tsAnchor = isWeb && !audioUrl
+        ? '<span class="tx-ts">' + tsLabel + '</span>'
+        : isWeb ? '<a class="tx-ts" href="#" data-seek="' + tsStart +
             '" title="Play from ' + tsLabel + '">' + tsLabel + '</a>'
         : '<a class="tx-ts" href="' + escapeAttr('https://www.youtube.com/watch?v=' +
             encodeURIComponent(videoId) + '&t=' + tsStart) +
@@ -232,6 +233,18 @@
       .catch(function () { return null; });
   }
 
+  // Archive recordings sit in private storage: ask for a link that works for a
+  // few hours. No link just means no player.
+  function addAudio(videoId, entry) {
+    if (videoId.indexOf('fbc-') !== 0 || (entry && entry.audio_url)) return Promise.resolve(entry);
+    return fetch(API_BASE + '/audio/' + encodeURIComponent(videoId))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        return d && d.url ? Object.assign({ source: 'website' }, entry, { audio_url: d.url }) : entry;
+      })
+      .catch(function () { return entry; });
+  }
+
   function bindElements() {
     els.title = $('tx-title');
     els.eyebrow = $('tx-eyebrow');
@@ -290,7 +303,7 @@
     // The catalog entry carries the description and section headers. Fetch it
     // alongside the transcript and render once both arrive, so the section
     // headers can be interleaved and the contents table matches them.
-    var entryP = fetchEntry(videoId);
+    var entryP = fetchEntry(videoId).then(function (entry) { return addAudio(videoId, entry); });
 
     var txP = fetch(API_BASE + '/transcript/' + encodeURIComponent(videoId))
       .then(function (r) {
