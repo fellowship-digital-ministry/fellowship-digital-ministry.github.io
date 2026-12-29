@@ -4,10 +4,8 @@
 > `assets/js/auth.js` sends requests for `assets/data/sermons_catalog.json` and
 > `assets/data/bible/*` to the API's `/data/...` addresses, with a pass obtained
 > from the shared church password. The check itself is in `sermon-library/api/auth.py`.
-> The keep-awake ping now runs from the home server
-> (`sermon-library/bin/systemd/fellowship-keep-warm.timer`). Older passages below
-> that mention `fetch_bible_data`, `keep_api_warm` or committed data describe the
-> previous setup.
+> Older passages below that mention `fetch_bible_data` or committed sermon data
+> describe the previous setup.
 
 A project by Ryan Wolfslayer for exploring sermons from Fellowship Baptist
 Church (Oakton, VA): ask questions about what has been preached, read full
