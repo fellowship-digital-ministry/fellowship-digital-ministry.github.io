@@ -435,7 +435,7 @@
         var html = sermons.map(function (s) {
           var date = formatPublishDate(s.publish_date);
           var passageGuess = extractPassageFromTitle(s.title);
-          var ytUrl = s.url || ('https://www.youtube.com/watch?v=' + s.video_id);
+          var ytUrl = !hasVideo(s.video_id) ? '' : s.url || ('https://www.youtube.com/watch?v=' + s.video_id);
           var readBtn = passageGuess
             ? '<a class="refv-recent-btn refv-recent-btn-read" href="#' +
                 encodeURIComponent(passageGuess.book.slug) + '/' +
@@ -451,8 +451,8 @@
               '<button type="button" class="refv-recent-btn" data-action="transcript" ' +
                 'data-video="' + escapeAttr(s.video_id) + '" data-ts="0" ' +
                 'data-title="' + escapeAttr(s.title || 'Sermon') + '">Read transcript</button>' +
-              '<a class="refv-recent-btn" href="' + escapeAttr(ytUrl) +
-                '" target="_blank" rel="noopener">YouTube ↗</a>' +
+              (ytUrl ? '<a class="refv-recent-btn" href="' + escapeAttr(ytUrl) +
+                '" target="_blank" rel="noopener">YouTube ↗</a>' : '') +
             '</div>' +
           '</li>';
         }).join('');
@@ -1102,7 +1102,13 @@
     );
   }
 
+  // Recordings from the church's own archive (fbc- ids) were never on YouTube.
+  function hasVideo(videoId) {
+    return !!videoId && videoId.indexOf('fbc-') !== 0;
+  }
+
   function renderOccurrenceCard(ref, index) {
+    var video = hasVideo(ref.video_id);
     var sermonTitle = escapeHtml(ref.sermon_title || 'Sermon');
     var ts = formatTimestamp(ref.start_time);
     var url = ref.url || ('https://www.youtube.com/watch?v=' + (ref.video_id || '') + '&t=' + Math.floor(ref.start_time || 0));
@@ -1165,15 +1171,15 @@
       summaryHtml +
       snippetHtml +
       '<div class="refv-occ-actions">' +
-        '<button class="refv-occ-btn is-primary" data-action="watch" data-video="' + escapeAttr(ref.video_id) +
+        (video ? '<button class="refv-occ-btn is-primary" data-action="watch" data-video="' + escapeAttr(ref.video_id) +
           '" data-ts="' + (ref.start_time || 0) + '" data-title="' + escapeAttr(ref.sermon_title || 'Sermon') + '" type="button">' +
           '▶ Watch' +
-        '</button>' +
-        '<button class="refv-occ-btn" data-action="transcript" data-video="' + escapeAttr(ref.video_id) +
+        '</button>' : '') +
+        '<button class="refv-occ-btn' + (video ? '' : ' is-primary') + '" data-action="transcript" data-video="' + escapeAttr(ref.video_id) +
           '" data-ts="' + (ref.start_time || 0) + '" data-title="' + escapeAttr(ref.sermon_title || 'Sermon') + '" type="button">' +
           'Transcript' +
         '</button>' +
-        '<a class="refv-occ-btn" href="' + escapeAttr(url) + '" target="_blank" rel="noopener">YouTube ↗</a>' +
+        (video ? '<a class="refv-occ-btn" href="' + escapeAttr(url) + '" target="_blank" rel="noopener">YouTube ↗</a>' : '') +
       '</div>' +
     '</article>';
   }

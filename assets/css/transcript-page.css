@@ -89,6 +89,8 @@ body.transcript-page {
   cursor: pointer;
   transition: border-color 0.12s ease, color 0.12s ease, background 0.12s ease;
 }
+/* The display above would otherwise show a button the page has hidden. */
+.tx-action[hidden] { display: none; }
 .tx-action:hover,
 .tx-action:focus-visible {
   border-color: var(--tx-primary);
