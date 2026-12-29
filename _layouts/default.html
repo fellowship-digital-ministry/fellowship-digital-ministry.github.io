@@ -13,6 +13,10 @@
   <link rel="stylesheet" href="{{ '/assets/css/style-additions.css' | relative_url }}?v={{ cache_bust }}">
   <link rel="stylesheet" href="{{ '/assets/css/mobile-friendly-header.css' | relative_url }}?v={{ cache_bust }}">
   <link rel="stylesheet" href="{{ '/assets/css/mobile-sources.css' | relative_url }}?v={{ cache_bust }}">
+  <link rel="stylesheet" href="{{ '/assets/css/auth.css' | relative_url }}?v={{ cache_bust }}">
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Must run before any script that loads sermon data. -->
+  <script src="{{ '/assets/js/auth.js' | relative_url }}?v={{ cache_bust }}"></script>
   {% if page.custom_class == 'search-page' %}
   <link rel="stylesheet" href="{{ '/assets/css/search.css' | relative_url }}?v={{ cache_bust }}">
   {% endif %}
@@ -77,6 +81,7 @@
         </div>
         <div class="footer-links">
           <a href="{{ site.church_website }}" target="_blank">Visit Church Website →</a>
+          <button type="button" class="site-sign-out" onclick="siteSignOut()">Sign out on this device</button>
         </div>
       </div>
     </div>

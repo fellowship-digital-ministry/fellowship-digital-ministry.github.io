@@ -1,0 +1,14 @@
+.gate-open { overflow: hidden; }
+.gate { position: fixed; inset: 0; z-index: 100000; display: flex; padding: 16px; overflow-y: auto; background: #f4f7f9; }
+.gate-card { box-sizing: border-box; width: 100%; max-width: 400px; margin: auto; padding: 28px 24px; background: #fff; border: 1px solid #d5dde3; border-radius: 8px; font: 16px/1.5 'Open Sans', sans-serif; color: #26323a; }
+.gate-card h1 { margin: 0 0 8px; font: 700 24px/1.25 'PT Serif', serif; color: inherit; }
+.gate-card p { margin: 0 0 18px; }
+.gate-card label { display: block; margin-bottom: 6px; font-weight: 600; }
+.gate-card input[type="password"], .gate-card input[type="text"] { box-sizing: border-box; width: 100%; padding: 11px 12px; font-size: 16px; border: 1px solid #7d8c97; border-radius: 6px; }
+.gate-card .gate-show { margin: 10px 0 0; font-weight: 400; }
+.gate-card .gate-message { min-height: 24px; margin: 10px 0; color: #a3261b; }
+.gate .gate-card button[type="submit"] { width: 100%; min-height: 46px; font: 600 16px 'Open Sans', sans-serif; color: #fff !important; background: #641c13; border: 0; border-radius: 6px; cursor: pointer; }
+.gate-card button:disabled { opacity: .6; cursor: wait; }
+.gate-card a { display: block; margin-top: 16px; text-align: center; color: #641c13; }
+.gate-card :focus-visible { outline: 3px solid #b5533f; outline-offset: 2px; }
+.site-sign-out { padding: 0; font: inherit; color: inherit; text-decoration: underline; background: none; border: 0; cursor: pointer; }
