@@ -2512,18 +2512,9 @@ function createSourceElement(source, index, opts) {
             suggestedQueries = data.suggested_queries || [];
 
             // Add sources panel + toggle button (mirrors displayAnswer's logic).
-            // Also suppress sources when the backend's OFF-TOPIC POLICY fires.
-            // Use broad substring matches the model can't easily paraphrase
-            // away — "this tool" and "outside the scope" essentially never
-            // appear in a legitimate sermon answer (which talks about what
-            // the preacher said, not about the tool's capabilities).
-            const lower = accumulatedText.toLowerCase();
-            const isNoResults = accumulatedText.includes(translate('no-results')) ||
-                                accumulatedText.includes("I couldn't find sermon content") ||
-                                lower.includes('this tool can') ||
-                                lower.includes('this tool addresses') ||
-                                lower.includes('outside the scope');
-            if (sourcesData.length > 0 && !isNoResults) {
+            // The search service sends only the passages the answer rests on, and
+            // none when it declines, so the page shows whatever it is given.
+            if (sourcesData.length > 0) {
               populateSourcesPanelAndAddToggle(contentEl, sourcesData);
             }
 
@@ -3013,8 +3004,8 @@ function displayAnswer(data) {
   // Regular processing for a response
   const messageElement = addMessage(data.answer, 'bot');
   
-  // ONLY display sources button if there are ACTUAL sermon sources AND NOT a "no results" response
-  if (hasSermonContent && !isNoResultsResponse) {
+  // The service sends only the passages the answer rests on, and none when it declines
+  if (hasSermonContent) {
     const messageContent = messageElement.querySelector('.claude-message-content');
     populateSourcesPanelAndAddToggle(messageContent, data.sources);
   }
