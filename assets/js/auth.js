@@ -85,14 +85,13 @@
     gate.innerHTML =
       '<form class="gate-card">' +
       '<h1 id="gate-title">Fellowship sermon library</h1>' +
-      '<p>Enter the church password. This device will stay signed in for 90 days.</p>' +
+      '<p>Please sign in. This device will stay signed in for 90 days.</p>' +
       '<label for="gate-password">Password</label>' +
       '<input id="gate-password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required maxlength="200">' +
       '<label class="gate-show"><input type="checkbox"> Show password</label>' +
       '<p class="gate-message" role="alert"></p>' +
       '<button type="submit">Sign in</button>' +
-      '<p class="gate-help" hidden><strong>Need the password?</strong> We would love to hear from you. ' +
-      '<a target="_blank" rel="noopener">Contact the church</a> and include your name.</p>' +
+      '<p class="gate-help" hidden><a target="_blank" rel="noopener">Request access</a></p>' +
       '<a class="gate-home" href="/">Back to the home page</a>' +
       '</form>';
     var contact = contactUrl();
