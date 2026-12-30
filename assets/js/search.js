@@ -915,7 +915,9 @@ const SermonSearch = (function() {
    */
   function formatSermonTitle(title) {
     if (!title) return 'Unknown Sermon';
-    return title.replace(/^["']|["']$/g, '');
+    const whole = title.match(/^(["'])(.*)\1$/);
+    // Only a title that is quoted from end to end loses its quotation marks: '"Saved" Acts 16' keeps both
+    return whole && !whole[2].includes(whole[1]) ? whole[2] : title;
   }
 
   /**
