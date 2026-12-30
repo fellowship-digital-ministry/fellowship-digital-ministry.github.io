@@ -614,7 +614,7 @@ const SermonSearch = (function() {
   const translations = {
     en: {
       "welcome-title": "Welcome to the Sermon Search Tool",
-      "welcome-intro": "Ask any question about the sermons and receive answers based on sermon content with timestamped video links.",
+      "welcome-intro": "Ask any question about the sermons and receive answers based on sermon content with timestamped links to the video or recording.",
       "suggestion-heading": "Try asking about:",
       "example-1": "How can I be saved?",
       "example-2": "What does it mean to pour out your heart to God?",
@@ -622,6 +622,7 @@ const SermonSearch = (function() {
       "example-4": "What does Elisha teach about God's power?",
       "example-5": "Why read the King James Bible?",
       "watch-video": "Watch Video",
+      "listen-audio": "Listen",
       "hide-video": "Hide Video",
       "view-transcript": "View Transcript",
       "hide-transcript": "Hide Transcript",
@@ -655,6 +656,7 @@ const SermonSearch = (function() {
       "example-4": "¿Qué nos enseña Eliseo sobre el poder de Dios?",
       "example-5": "¿Por qué leer la Biblia Reina Valera?",
       "watch-video": "Ver Video",
+      "listen-audio": "Escuchar",
       "hide-video": "Ocultar Video",
       "view-transcript": "Ver Transcripción",
       "hide-transcript": "Ocultar Transcripción",
@@ -688,6 +690,7 @@ const SermonSearch = (function() {
       "example-4": "以利沙关于神能力的教导是什么？",
       "example-5": "为什么要读和合本圣经？",
       "watch-video": "观看视频",
+      "listen-audio": "收听",
       "hide-video": "隐藏视频",
       "view-transcript": "查看文字稿",
       "hide-transcript": "隐藏文字稿",
@@ -1647,7 +1650,8 @@ function createSourceElement(source, index, opts) {
   </svg> ${strength.label}`;
   
   meta.appendChild(timestamp);
-  meta.appendChild(match);
+  // Every source listed is one the answer rests on, so a "loose" tag only undercuts it.
+  if (strength.cls !== 'is-loose') meta.appendChild(match);
   
   // Create actions with improved accessibility and modal support
   const actions = document.createElement('div');
@@ -2933,7 +2937,7 @@ function displaySearchResults(data, query) {
       `<div class="find-sermon-group-title">${escapeHTML(formatSermonTitle(g.title))}</div>` +
       `<div class="find-sermon-group-sub">` +
         `<span class="find-sermon-group-date">${escapeHTML(dateText)}</span>` +
-        `<span class="claude-source-match ${strength.cls}" title="${strength.pct}% similarity">${strength.label}</span>` +
+        (strength.cls === 'is-loose' ? '' : `<span class="claude-source-match ${strength.cls}" title="${strength.pct}% similarity">${strength.label}</span>`) +
         `<span class="find-sermon-group-momentcount">${n} moment${n === 1 ? '' : 's'}</span>` +
       `</div>`;
     groupEl.appendChild(head);

@@ -64,9 +64,25 @@ test('a Bible reference offers Listen for recordings and Watch for videos', () =
   const viewer = fs.readFileSync(path.join(__dirname, '../../assets/js/reference-viewer.js'), 'utf8');
   const pick = (name) => { const i = viewer.indexOf(`  function ${name}(`); return viewer.slice(i, viewer.indexOf('\n  }\n', i) + 4); };
   const card = new Function('escapeHtml', 'escapeAttr', 'formatTimestamp', 'escapeRegex',
-    ['hasVideo', 'transcriptUrl', 'renderOccurrenceCard'].map(pick).join('\n') + '\nreturn renderOccurrenceCard;')(String, String, String, String);
+    ['hasVideo', 'transcriptUrl', 'formatPublishDate', 'sortRefs', 'renderOccurrences', 'renderOccurrenceCard'].map(pick).join('\n') +
+    '\nrenderOccurrenceCard.list = function (refs) { return renderOccurrences(sortRefs(refs)); };\nreturn renderOccurrenceCard;')(String, String, String, String);
   const audio = card({ video_id: 'fbc-x', start_time: 65.4 });
   assert.ok(audio.includes('href="/transcript.html?v=fbc-x&t=65&play=1">▶ Listen') && !audio.includes('Watch') && !audio.includes('YouTube'));
   const video = card({ video_id: 'M95WZQin3TU', start_time: 65 });
   assert.ok(video.includes('▶ Watch') && !video.includes('Listen'));
+
+  // The date a sermon was preached is shown; a sermon without one says nothing.
+  assert.ok(card({ video_id: 'a', sermon_date: '20250518' }).includes('May 18, 2025'));
+  assert.ok(!card({ video_id: 'a', sermon_date: null }).includes('refv-occ-meta-date'));
+
+  // Newest first, undated last, and a sermon citing the verse twice gets one heading.
+  const list = card.list([
+    { video_id: 'old', sermon_title: 'Old One', sermon_date: '20120101', start_time: 5 },
+    { video_id: 'none', sermon_title: 'Undated', sermon_date: null, start_time: 5 },
+    { video_id: 'new', sermon_title: 'New One', sermon_date: '20260104', start_time: 90 },
+    { video_id: 'new', sermon_title: 'New One', sermon_date: '20260104', start_time: 30 },
+  ]);
+  assert.ok(list.indexOf('New One') < list.indexOf('Old One') && list.indexOf('Old One') < list.indexOf('Undated'));
+  assert.equal(list.split('New One').length - 1, 1 + 2 * 2);  // one heading, plus two data-title attributes per card
+  assert.ok(list.includes('Jan 4, 2026 · 2 moments'));
 });

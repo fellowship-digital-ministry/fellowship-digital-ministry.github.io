@@ -629,7 +629,7 @@
         return;
       }
       vrefs = sortRefs(vrefs);
-      els.occurrences.innerHTML = vrefs.map(renderOccurrenceCard).join('');
+      els.occurrences.innerHTML = renderOccurrences(vrefs);
       wireOccurrenceButtons(els.occurrences);
       return;
     }
@@ -656,16 +656,51 @@
           book.display + ' ' + chapter + ' yet.</div>';
         return;
       }
-      els.occurrences.innerHTML = sortRefs(refs).map(renderOccurrenceCard).join('');
+      els.occurrences.innerHTML = renderOccurrences(sortRefs(refs));
       wireOccurrenceButtons(els.occurrences);
     });
   }
 
+  // Newest sermon first, undated ones last; within a sermon, in the order preached.
   function sortRefs(refs) {
     return refs.slice().sort(function (a, b) {
-      return (a.video_id || '').localeCompare(b.video_id || '')
+      return String(b.sermon_date || '').localeCompare(String(a.sermon_date || ''))
+        || (a.video_id || '').localeCompare(b.video_id || '')
         || (a.start_time || 0) - (b.start_time || 0);
     });
+  }
+
+  function formatPublishDate(raw) {
+    var s = String(raw || '');
+    if (!/^\d{8}$/.test(s)) return '';
+    var m = parseInt(s.slice(4, 6), 10);
+    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    if (m < 1 || m > 12) return '';
+    return months[m - 1] + ' ' + parseInt(s.slice(6, 8), 10) + ', ' + s.slice(0, 4);
+  }
+
+  // Cards for a sorted list of references. A sermon that cites the verse more
+  // than once is shown under one heading, not as a run of look-alike cards.
+  function renderOccurrences(refs) {
+    var html = '';
+    for (var i = 0; i < refs.length;) {
+      var j = i + 1;
+      while (j < refs.length && refs[j].video_id === refs[i].video_id) j++;
+      if (j - i === 1) {
+        html += renderOccurrenceCard(refs[i], false);
+      } else {
+        var date = formatPublishDate(refs[i].sermon_date);
+        html += '<section class="refv-sermon-group">' +
+          '<div class="refv-sermon-group-head">' +
+            '<span class="refv-sermon-group-label">' + escapeHtml(refs[i].sermon_title || 'Sermon') + '</span>' +
+            '<span class="refv-sermon-group-count">' + (date ? date + ' · ' : '') + (j - i) + ' moments</span>' +
+          '</div>' +
+          refs.slice(i, j).map(function (r) { return renderOccurrenceCard(r, true); }).join('') +
+        '</section>';
+      }
+      i = j;
+    }
+    return html;
   }
 
   function wireOccurrenceButtons(scope) {
@@ -948,7 +983,7 @@
     var items = verse != null ? sortRefs(cc.byVerse[verse] || []) : [];
     var title = verse != null ? (bookDisplay + ' ' + ch + ':' + verse) : (bookDisplay + ' ' + ch);
     var body = items.length
-      ? items.map(renderOccurrenceCard).join('')
+      ? renderOccurrences(items)
       : '<div class="refv-empty">No sermons here yet.</div>';
 
     els.sermonsModalTitle.textContent = title;
@@ -1107,7 +1142,8 @@
     return !!videoId && videoId.indexOf('fbc-') !== 0;
   }
 
-  function renderOccurrenceCard(ref, index) {
+  function renderOccurrenceCard(ref, grouped) {
+    var date = grouped ? '' : formatPublishDate(ref.sermon_date);
     var video = hasVideo(ref.video_id);
     var sermonTitle = escapeHtml(ref.sermon_title || 'Sermon');
     var ts = formatTimestamp(ref.start_time);
@@ -1163,9 +1199,10 @@
       : '';
 
     return '<article class="refv-occ">' +
-      '<h3 class="refv-occ-title">' + sermonTitle + '</h3>' +
+      (grouped ? '' : '<h3 class="refv-occ-title">' + sermonTitle + '</h3>') +
       '<div class="refv-occ-meta">' +
-        '<span class="refv-occ-meta-ts">' + ts + '</span>' +
+        (date ? '<span class="refv-occ-meta-date">' + date + '</span>' : '') +
+        '<span class="refv-occ-meta-ts">' + (date ? 'at ' : '') + ts + '</span>' +
         implicitTag +
       '</div>' +
       summaryHtml +
