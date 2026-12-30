@@ -9,12 +9,14 @@ const code = fs.readFileSync(path.join(__dirname, '../../assets/js/transcript-pa
 const css = fs.readFileSync(path.join(__dirname, '../../assets/css/transcript-page.css'), 'utf8');
 const ids = ['title', 'eyebrow', 'meta', 'notes', 'body', 'back', 'totop'];
 
-async function open(videoId, audio, entry) {
+async function open(videoId, audio, entry, more = '') {
   const html = ids.map((i) => `<div id="tx-${i}"></div>`).join('') + `<style>${css}</style>` +
     '<div id="tx-actions"><a class="tx-action tx-action-primary" id="tx-watch" target="_blank" hidden></a></div>';
-  const dom = new JSDOM(html, { url: `https://x.test/transcript.html?v=${videoId}&t=65`, runScripts: 'outside-only', pretendToBeVisual: true });
+  const dom = new JSDOM(html, { url: `https://x.test/transcript.html?v=${videoId}&t=65${more}`, runScripts: 'outside-only', pretendToBeVisual: true });
   const asked = [];
   dom.window.scrollTo = () => {};
+  let plays = 0;
+  dom.window.HTMLMediaElement.prototype.play = () => { plays += 1; return Promise.reject(new Error('blocked')); };
   dom.window.fetch = async (url) => {
     asked.push(url);
     if (url.includes('/audio/')) return { ok: !!audio, json: async () => ({ url: audio }) };
@@ -24,7 +26,7 @@ async function open(videoId, audio, entry) {
   dom.window.eval(code);
   await new Promise((r) => setTimeout(r, 60));
   const d = dom.window.document;
-  return { player: d.querySelector('audio'), stamp: d.querySelector('.tx-ts'), watch: d.getElementById('tx-watch'), asked,
+  return { plays: () => plays, player: d.querySelector('audio'), stamp: d.querySelector('.tx-ts'), watch: d.getElementById('tx-watch'), asked,
     watchShown: dom.window.getComputedStyle(d.getElementById('tx-watch')).display !== 'none' };
 }
 
@@ -48,4 +50,23 @@ test('sermons with their own recording or video do not ask', async () => {
   assert.ok(video.watchShown && own.watchShown);
   assert.ok(!video.asked.some((u) => u.includes('catalog')));
   assert.ok(video.watch.href.includes('youtube.com') && !video.asked.some((u) => u.includes('/audio/')));
+});
+
+test('Listen plays on the page, and starts by itself only when a Listen button led here', async () => {
+  const plain = await open('fbc-2020-01-01am-x', 'https://store.test/a.mp3');
+  assert.equal(plain.plays(), 0);
+  plain.watch.click();
+  assert.equal(plain.plays(), 1);
+  assert.equal((await open('fbc-2020-01-01am-x', 'https://store.test/a.mp3', null, '&play=1')).plays(), 1);
+});
+
+test('a Bible reference offers Listen for recordings and Watch for videos', () => {
+  const viewer = fs.readFileSync(path.join(__dirname, '../../assets/js/reference-viewer.js'), 'utf8');
+  const pick = (name) => { const i = viewer.indexOf(`  function ${name}(`); return viewer.slice(i, viewer.indexOf('\n  }\n', i) + 4); };
+  const card = new Function('escapeHtml', 'escapeAttr', 'formatTimestamp', 'escapeRegex',
+    ['hasVideo', 'transcriptUrl', 'renderOccurrenceCard'].map(pick).join('\n') + '\nreturn renderOccurrenceCard;')(String, String, String, String);
+  const audio = card({ video_id: 'fbc-x', start_time: 65.4 });
+  assert.ok(audio.includes('href="/transcript.html?v=fbc-x&t=65&play=1">▶ Listen') && !audio.includes('Watch') && !audio.includes('YouTube'));
+  const video = card({ video_id: 'M95WZQin3TU', start_time: 65 });
+  assert.ok(video.includes('▶ Watch') && !video.includes('Listen'));
 });

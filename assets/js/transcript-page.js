@@ -92,12 +92,16 @@
         els.watch.textContent = '▶ Listen (church audio)';
         els.watch.href = audioUrl;
         els.watch.removeAttribute('target');
+        // Play here, from the right moment, rather than opening the bare file.
+        els.watch.addEventListener('click', function (e) { e.preventDefault(); play(audioEl); });
         audioEl = document.createElement('audio');
         audioEl.className = 'tx-audio';
         audioEl.controls = true;
         audioEl.preload = 'none';
         audioEl.src = audioUrl + (focusSec ? '#t=' + Math.floor(focusSec) : '');
         els.actions.appendChild(audioEl);
+        // Arrived from a Listen button. A browser that won't start sound by itself leaves the player ready.
+        if (getParam('play')) play(audioEl);
       } else {
         els.watch.hidden = true; // no video and no audio url: don't show a broken link
       }
@@ -195,6 +199,11 @@
         window.scrollTo({ top: y, behavior: 'instant' in window ? 'instant' : 'auto' });
       }
     });
+  }
+
+  function play(audioEl) {
+    var started = audioEl.play();
+    if (started && started.catch) started.catch(function () {});
   }
 
   // Render the metadata block under the header: a catalog-style description and

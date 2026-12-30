@@ -1174,8 +1174,8 @@
         (video ? '<button class="refv-occ-btn is-primary" data-action="watch" data-video="' + escapeAttr(ref.video_id) +
           '" data-ts="' + (ref.start_time || 0) + '" data-title="' + escapeAttr(ref.sermon_title || 'Sermon') + '" type="button">' +
           '▶ Watch' +
-        '</button>' : '') +
-        '<button class="refv-occ-btn' + (video ? '' : ' is-primary') + '" data-action="transcript" data-video="' + escapeAttr(ref.video_id) +
+        '</button>' : '<a class="refv-occ-btn is-primary" href="' + escapeAttr(transcriptUrl(ref.video_id, ref.start_time) + '&play=1') + '">▶ Listen</a>') +
+        '<button class="refv-occ-btn" data-action="transcript" data-video="' + escapeAttr(ref.video_id) +
           '" data-ts="' + (ref.start_time || 0) + '" data-title="' + escapeAttr(ref.sermon_title || 'Sermon') + '" type="button">' +
           'Transcript' +
         '</button>' +
@@ -1326,9 +1326,11 @@
   // navigation; browser back returns to the chapter the reader was on.
   function openTranscriptModal(videoId, startSec, title) {
     if (!videoId) return;
-    var url = '/transcript.html?v=' + encodeURIComponent(videoId) +
-      '&t=' + Math.floor(startSec || 0);
-    window.location.href = url;
+    window.location.href = transcriptUrl(videoId, startSec);
+  }
+
+  function transcriptUrl(videoId, startSec) {
+    return '/transcript.html?v=' + encodeURIComponent(videoId || '') + '&t=' + Math.floor(startSec || 0);
   }
 
   // ============================================================
