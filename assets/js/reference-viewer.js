@@ -1659,7 +1659,7 @@
 
     // Recent sermons load independently — non-blocking, fails silently
     // if the API isn't ready yet.
-    renderRecentSermons();
+    // The "Recent sermons" block is not wanted on this page, so it is never filled or shown.
   }
 
   if (document.readyState === 'loading') {
