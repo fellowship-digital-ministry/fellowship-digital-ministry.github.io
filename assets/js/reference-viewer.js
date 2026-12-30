@@ -1375,6 +1375,8 @@
   // ============================================================
 
   function wireLookup() {
+    // The passage box was taken off the page: it looked like a search and confused people.
+    if (!els.lookupForm) return;
     var activeIndex = -1;
     var lastSuggestions = [];
 
