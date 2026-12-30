@@ -557,12 +557,11 @@
     els.verseTextBlock.hidden = true;
     els.occurrences.innerHTML = '<div class="refv-loading">Loading…</div>';
     els.detailTitle.textContent = book.display + (chapter ? ' ' + chapter : '') + (verse ? ':' + verse : '');
-    // Subtitle is empty by default in chapter view — the reading itself + the
-    // burgundy verse dots tell the story. We only set a hint for the
-    // book-only landing (a chapter grid).
-    els.detailSub.textContent = chapter
-      ? ''
-      : 'Pick a chapter to begin reading.';
+    // One line of help: what the dots mean when reading a chapter, or what to
+    // do on the book-only landing (a chapter grid). A single verse needs none.
+    els.detailSub.textContent = !chapter
+      ? 'Pick a chapter to begin reading.'
+      : verse ? '' : 'A burgundy dot marks a verse preached at Fellowship. Select its number to see the sermons.';
 
     loadBook(book).then(function (data) {
       if (!chapter) {
